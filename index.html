@@ -677,6 +677,7 @@ tailwind.config = {
 <body class="bg-background text-on-surface font-['Epilogue'] selection:bg-primary-container selection:text-on-primary-container">
     <div class="fixed inset-0 noise-overlay z-[100]"></div>
 
+<<<<<<< HEAD
     <nav id="navbar" class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-white/10 shadow-[4px_4px_0px_0px_rgba(230,57,70,1)] transition-all duration-300">
         <div class="px-6 py-4">
             <div class="flex justify-between items-center">
@@ -695,6 +696,178 @@ tailwind.config = {
                     <button id="menuToggle" class="md:hidden text-white text-3xl" onclick="toggleMobileMenu()" aria-label="Toggle menu">
                         <span class="material-symbols-outlined">menu</span>
                     </button>
+=======
+<nav id="navbar" class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-white/10 shadow-[4px_4px_0px_0px_rgba(230,57,70,1)] transition-all duration-300">
+<div class="px-6 py-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<img alt="19 BULL GYM LOGO" class="h-8 md:h-10 object-contain" src="logo.jpeg" loading="lazy"/>
+<span class="text-xl md:text-2xl font-black italic tracking-tighter text-red-600">19 BULL GYM</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+    <a class="nav-link font-black tracking-tighter uppercase text-white active" href="#" data-section="home">HOME</a>
+    <a class="nav-link font-black tracking-tighter uppercase text-white" href="#programs" data-section="programs">PROGRAMS</a>
+    <a class="nav-link font-black tracking-tighter uppercase text-white" href="#membership" data-section="membership">MEMBERSHIP</a>
+    <a class="nav-link font-black tracking-tighter uppercase text-white" href="#contact" data-section="contact">CONTACT</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="#membership" class="btn-primary hidden md:inline-block font-bold py-2 px-6 uppercase tracking-tighter rounded-xl text-sm md:text-base">TRAIN NOW</a>
+<button id="menuToggle" class="md:hidden text-white text-3xl" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="md:hidden max-h-0 overflow-hidden">
+    <div class="flex flex-col gap-4 py-4 border-t border-white/10 mt-4">
+        <a class="nav-link font-bold uppercase text-white active py-2" href="#" data-section="home" onclick="toggleMobileMenu()">HOME</a>
+        <a class="nav-link font-bold uppercase text-white py-2" href="#programs" data-section="programs" onclick="toggleMobileMenu()">PROGRAMS</a>
+        <a class="nav-link font-bold uppercase text-white py-2" href="#membership" data-section="membership" onclick="toggleMobileMenu()">MEMBERSHIP</a>
+        <a class="nav-link font-bold uppercase text-white py-2" href="#contact" data-section="contact" onclick="toggleMobileMenu()">CONTACT</a>
+        <a href="#membership" class="btn-primary font-bold py-3 px-6 text-center rounded-xl uppercase" onclick="toggleMobileMenu()">TRAIN NOW</a>
+    </div>
+</div>
+</div>
+</nav>
+
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
+<img id="heroImg" class="w-full h-full object-cover grayscale opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-BUZXelmjSxae4qRYueEQgkAeXqtSNzcZ1q7TCGcgydjRLVs77E5hkJUPHooZcK_hbfVNWZdc7WmKL5fQlFDVYGfvxKzgjpXw2-I6p_uNITehbQ1IGsKRmqefbbXkUNDdXmLCIfSSYDvrKy2a3o5FvLp0eLLrN4P0q7kf6PhTqIZHRFwtRWnd1cocY2WlUBSmw7HzY72F44af13wiSWKhO1JqRly97soqUbsiweA2Mmm2FqNTBLaZ5MVPpN5olKXVVe-NIfRSASs" loading="lazy" alt="Bull Gym interior"/>
+</div>
+<div class="container mx-auto px-6 relative z-20">
+<div class="max-w-4xl">
+<p class="text-primary-container tracking-[0.3em] font-bold mb-4 uppercase fade-in">KUALA LUMPUR — MALAYSIA</p>
+<h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-wide mb-3 fade-in stagger-1 text-white uppercase">Bull Gym 19 Kuala Lumpur</h1>
+<p class="text-xl sm:text-2xl md:text-3xl font-bold text-primary-container mb-3 fade-in stagger-1">Affordable Gym Membership From RM60/Month</p>
+<p class="text-base md:text-lg text-gray-300 mb-5 fade-in stagger-2">Strength Training &bull; Weight Loss &bull; Personal Coaching</p>
+<h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-6 fade-in stagger-2 italic">NO EXCUSES. JUST IRON.</h2>
+<div class="flex flex-col md:flex-row gap-4 fade-in stagger-3">
+    <a class="btn-primary px-8 py-4 font-bold text-lg text-center rounded-xl btn-ripple" href="#membership">START TRAINING</a>
+<a class="btn-secondary px-8 py-4 font-bold text-lg text-center rounded-xl btn-ripple" href="#trial">Try for RM5</a>
+</div>
+<div class="flex flex-wrap gap-4 mt-10 fade-in stagger-4">
+<span class="bg-surface-container px-4 py-2 text-sm font-semibold rounded-xl">Fat Loss Program</span>
+<span class="bg-surface-container px-4 py-2 text-sm font-semibold rounded-xl">Strength Training</span>
+<span class="bg-surface-container px-4 py-2 text-sm font-semibold rounded-xl">Personal Coaching</span>
+</div>
+<div class="mt-6 fade-in stagger-4">
+<span id="crowdBadge" class="crowd-badge"></span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 right-10 hidden md:block">
+<span class="material-symbols-outlined text-6xl text-outline-variant animate-bounce">south</span>
+</div>
+</header>
+
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-4xl mx-auto text-center px-6">
+<h2 class="text-4xl md:text-5xl font-bold mb-6 fade-in">More Than Just a Gym</h2>
+<p class="text-gray-400 mb-6 fade-in stagger-1">At 19 Bull Gym, we believe fitness is not just about looking good — it's about feeling confident, strong, and healthy every day.</p>
+<p class="text-gray-400 fade-in stagger-2">We created this gym to help everyday people transform their lives through fitness. Whether you're a beginner or experienced, you'll feel welcome here.</p>
+</div>
+</section>
+
+<section class="py-20 bg-surface-container-low text-center" id="promo">
+<h2 class="text-4xl md:text-5xl font-bold mb-6 fade-in">NO FLUFF. NO GIMMICKS. JUST RESULTS.</h2>
+<p class="max-w-2xl mx-auto text-gray-400 mb-10 fade-in stagger-1">Real equipment. Real coaching. Real results. Starting from RM50.</p>
+<a href="#membership" class="btn-primary inline-block px-8 py-4 font-bold rounded-xl fade-in stagger-2">View Membership Plans</a>
+</section>
+
+<!-- Why Choose Section -->
+<section class="py-24 bg-surface" id="why-us">
+<div class="container mx-auto px-6">
+<div class="text-center mb-12">
+<span class="text-primary font-black tracking-widest uppercase text-sm">WHY US</span>
+<h2 class="text-4xl md:text-5xl font-black uppercase italic mt-2 fade-in">Why Choose Bull Gym 19?</h2>
+</div>
+<div class="max-w-xl mx-auto overflow-x-auto fade-in stagger-1">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b-2 border-primary/40">
+<th class="py-4 px-6 text-primary tracking-widest text-sm uppercase">Feature</th>
+<th class="py-4 px-6 text-primary tracking-widest text-sm uppercase text-center">Bull Gym 19</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30">
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Monthly from RM60</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">No Contract</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Beginner Friendly</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Personal Training</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Student Discount</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Female Membership</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+<tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Self-Service Access</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="py-32" id="programs">
+<div class="container mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="slide-in-left">
+<span class="text-primary font-black tracking-widest uppercase">OUR PROGRAMS</span>
+<h2 class="text-5xl md:text-7xl font-black uppercase italic">CHOOSE YOUR PATH</h2>
+</div>
+<p class="max-w-md text-on-surface-variant text-right slide-in-right">Beginner or experienced, we have programs designed to help you reach your fitness goals.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="group relative bg-surface-container-high min-h-[400px] md:h-[500px] overflow-hidden rounded-xl hover-lift scale-in stagger-1">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-60" src="images/strength-training.jpeg" loading="lazy" alt="Strength training at Bull Gym"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<h3 class="text-3xl font-black uppercase italic mb-2">STRENGTH TRAINING</h3>
+<p class="text-on-surface-variant mb-6">Build muscle, increase strength, and improve your overall fitness.</p>
+<div class="intensity-meter h-2 w-full mb-4 rounded-full"></div>
+<div class="flex justify-between items-center">
+<span class="text-[10px] font-black tracking-widest text-primary uppercase">INTENSITY: HIGH</span>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+        <div class="group relative bg-surface-container-high min-h-[400px] md:h-[500px] overflow-hidden rounded-xl hover-lift scale-in stagger-2">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-60" src="images/weight-loss.jpeg" loading="lazy" alt="Weight loss program at Bull Gym"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<h3 class="text-3xl font-black uppercase italic mb-2">WEIGHT LOSS</h3>
+<p class="text-on-surface-variant mb-6">Lose fat effectively with guided workouts and simple nutrition advice.</p>
+<div class="intensity-meter h-2 w-full mb-4 rounded-full"></div>
+<div class="flex justify-between items-center">
+<span class="text-[10px] font-black tracking-widest text-primary uppercase">INTENSITY: EXTREME</span>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+        <div class="group relative bg-surface-container-high min-h-[400px] md:h-[500px] overflow-hidden rounded-xl hover-lift scale-in stagger-3">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-60" src="images/personal-training.jpeg" loading="lazy" alt="Personal training at Bull Gym"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full">
+<h3 class="text-3xl font-black uppercase italic mb-2">PERSONAL TRAINING</h3>
+<p class="text-on-surface-variant mb-6">One-on-one coaching tailored to your fitness goals and level.</p>
+<div class="intensity-meter h-2 w-full mb-4 rounded-full"></div>
+<div class="flex justify-between items-center">
+<span class="text-[10px] font-black tracking-widest text-primary uppercase">INTENSITY: CUSTOM</span>
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Video Section - Gym Tour -->
+<section class="py-24 text-center bg-black">
+    <h2 class="text-4xl md:text-5xl font-bold mb-2 fade-in">See The Gym In Action</h2>
+    <p class="text-primary font-bold tracking-widest uppercase text-sm mb-3 fade-in stagger-1">&#9654; Watch 30 sec gym tour</p>
+    <p class="text-gray-400 mb-10 fade-in stagger-1">Real people. Real workouts. Real results.</p>
+    <div class="max-w-4xl mx-auto px-6">
+        <div class="relative bg-surface-container-high rounded-xl overflow-hidden shadow-lg scale-in stagger-2">
+            <div id="videoOverlay" class="video-overlay-btn" onclick="startGymVideo()">
+                <div class="video-play-circle">
+                    <span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings:'FILL' 1">play_arrow</span>
+>>>>>>> origin/main
                 </div>
             </div>
             <!-- Mobile Menu -->
