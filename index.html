@@ -1,1526 +1,1368 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: https:; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://www.instagram.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; frame-src https://www.google.com https://www.instagram.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; media-src 'self' https:;" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: https:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; frame-src https://www.google.com; connect-src 'self'; media-src 'self' https:;" />
     <meta name="description" content="Bull Gym 19 Kuala Lumpur - Affordable fitness for everyone. Memberships from RM60/month (RM60–RM80). Strength training, weight loss, personal coaching. Beginner-friendly gym." />
     <meta name="keywords" content="Bull Gym 19, BullGym19, Kuala Lumpur gym, affordable gym Malaysia, fitness center KL, personal training, weight loss, gym taman teratai mewah" />
 
-    <!-- Open Graph Meta Tags -->
+    <!-- Open Graph -->
     <meta property="og:title" content="Bull Gym 19 Kuala Lumpur - Memberships from RM60/month" />
-    <meta property="og:description" content="Your fitness journey starts here. Strength training, weight loss, personal coaching. Beginner-friendly gym in Kuala Lumpur." />
-    <meta property="og:image" content="logo.jpeg" />
+    <meta property="og:description" content="Strength training, weight loss, personal coaching. Memberships from RM60/month in Taman Teratai Mewah, Kuala Lumpur." />
+    <meta property="og:image" content="https://bullgym19.com/logo.jpeg" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://bullgym19.com" />
+    <meta property="og:url" content="https://bullgym19.com/" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Bull Gym 19 Kuala Lumpur - Affordable Fitness" />
     <meta name="twitter:description" content="Memberships from RM60/month. Strength training, weight loss, personal coaching." />
-    <meta name="twitter:image" content="logo.jpeg" />
+    <meta name="twitter:image" content="https://bullgym19.com/logo.jpeg" />
 
     <title>Bull Gym 19 Kuala Lumpur | Affordable Fitness Gym</title>
     <link rel="canonical" href="https://bullgym19.com/" />
-    <link rel="icon" type="image/jpeg" href="logo.jpeg" />
     <link rel="icon" type="image/png" href="logo.png" />
-    <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="icon" type="image/jpeg" href="logo.jpeg" />
+    <link rel="apple-touch-icon" href="logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,0..1,0&icon_names=arrow_forward,bolt,call,campaign,chat,check,close,directions,expand_more,female,fitness_center,groups,handshake,local_parking,location_on,menu,open_in_new,person,photo_camera,play_arrow,savings,schedule,school,self_improvement,star,videocam_off,workspace_premium&display=block" rel="stylesheet" />
 
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HealthClub",
+      "name": "Bull Gym 19",
+      "image": "https://bullgym19.com/logo.jpeg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "23-2, Jalan 1/23f, Taman Teratai Mewah",
+        "addressLocality": "Kuala Lumpur",
+        "postalCode": "53000",
+        "addressCountry": "MY"
+      },
+      "telephone": "+60127989032",
+      "url": "https://bullgym19.com",
+      "priceRange": "RM60-RM80 per month",
+      "openingHoursSpecification": [
         {
-          "@context": "https://schema.org",
-          "@type": "HealthClub",
-          "name": "Bull Gym 19",
-          "image": "https://bullgym19.com/logo.jpeg",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "23-2, Jalan 1/23f, Taman Teratai Mewah",
-            "addressLocality": "Kuala Lumpur",
-            "postalCode": "53000",
-            "addressCountry": "MY"
-          },
-          "telephone": "+60127989035",
-          "url": "https://bullgym19.com",
-          "priceRange": "RM60-RM80 per month",
-          "openingHoursSpecification": [
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-                "Saturday"
-              ],
-              "opens": "09:00",
-              "closes": "00:00"
-            },
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": "Sunday",
-              "opens": "12:00",
-              "closes": "22:00"
-            }
-          ],
-          "sameAs": [
-            "https://www.instagram.com/bullgym19/",
-            "https://www.tiktok.com/@bull.gym19"
-          ]
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "09:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "12:00",
+          "closes": "22:00"
         }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/bullgym19/",
+        "https://www.tiktok.com/@bull.gym19"
+      ]
+    }
     </script>
-
 
     <!-- FAQ structured data: kept in sync with the visible FAQ section -->
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Do I need a contract to join?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No contract required. Pay monthly and cancel anytime — no lock-in periods."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can beginners join Bull Gym 19?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "We welcome all fitness levels — our trainers are happy to guide beginners."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is there a ladies membership?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. We offer dedicated female membership plans at affordable rates."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do you provide personal training?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Our personal training sessions are available for all members and can be customised to your goals."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is parking available?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, parking is available near the gym at Taman Teratai Mewah."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How much is the monthly membership?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Men: RM80/month; women: RM70/month; students and seniors: RM60/month. A one-time RM30 registration fee applies."
-              }
-            }
-          ]
-        }
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do I need a contract to join?", "acceptedAnswer": { "@type": "Answer", "text": "No contract required. Pay monthly and cancel anytime — no lock-in periods." } },
+        { "@type": "Question", "name": "Can beginners join Bull Gym 19?", "acceptedAnswer": { "@type": "Answer", "text": "We welcome all fitness levels — our trainers are happy to guide beginners." } },
+        { "@type": "Question", "name": "Is there a ladies membership?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We offer dedicated female membership plans at affordable rates." } },
+        { "@type": "Question", "name": "Do you provide personal training?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our personal training sessions are available for all members and can be customised to your goals." } },
+        { "@type": "Question", "name": "Is parking available?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, parking is available near the gym at Taman Teratai Mewah." } },
+        { "@type": "Question", "name": "How much is the monthly membership?", "acceptedAnswer": { "@type": "Answer", "text": "Men: RM80/month; women: RM70/month; students and seniors: RM60/month. A one-time RM30 registration fee applies." } }
+      ]
+    }
     </script>
-    <script>
-tailwind.config = {
-                  darkMode: "class",
-                  theme: {
-                    extend: {
-                      colors: {
-                        "primary-container": "#ff535b",
-                        "on-primary-container": "#5b000e",
-                        "background": "#131313",
-                        "surface-container-high": "#2a2a2a",
-                        "on-surface": "#e5e2e1",
-                        "outline": "#ab8987",
-                        "primary": "#ffb3b1",
-                        "surface-container-highest": "#353534",
-                        "secondary": "#c8c6c5",
-                        "surface-container": "#201f1f",
-                        "surface": "#131313",
-                        "on-surface-variant": "#e4bebc",
-                        "tertiary-container": "#2fa096",
-                        "on-tertiary-container": "#00302c",
-                        "surface-container-low": "#1c1b1b",
-                        "outline-variant": "#5b403f",
-                        "on-primary": "#680011"
-                      }
-                    }
-                  }
-}
-    </script>
+
     <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        /* ==========================================================
+           19 BULL GYM — design tokens
+           ========================================================== */
+        :root {
+            --bg: #0b0b0c;
+            --bg-2: #121214;
+            --surface: #17171a;
+            --surface-2: #1f1f23;
+            --line: rgba(255, 255, 255, 0.08);
+            --line-strong: rgba(255, 255, 255, 0.16);
+            --text: #f4f4f5;
+            --muted: #a1a1aa;
+            --dim: #71717a;
+            --red: #e11d2a;
+            --red-bright: #ff3b47;
+            --red-deep: #7f1d1d;
+            --red-glow: rgba(225, 29, 42, 0.45);
+            --green: #22c55e;
+            --wa: #25d366;
+
+            --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+            --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+            --radius: 18px;
+            --radius-sm: 12px;
+            --container: 1200px;
+            --pad: clamp(1.25rem, 4vw, 2rem);
+            --section: clamp(4.5rem, 10vw, 8rem);
+            --nav-h: 68px;
+            --ease: cubic-bezier(.2, .8, .2, 1);
         }
 
-        .brutalist-shadow {
-            box-shadow: 4px 4px 0px 0px rgba(230,57,70,1);
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); -webkit-text-size-adjust: 100%; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
         }
+        img, video, iframe { display: block; max-width: 100%; }
+        a { color: inherit; text-decoration: none; }
+        button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+        ::selection { background: var(--red); color: #fff; }
+        :focus-visible { outline: 2px solid var(--red-bright); outline-offset: 3px; border-radius: 6px; }
 
-        .noise-overlay {
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-            opacity: 0.03;
-            pointer-events: none;
+        .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--pad); }
+        .section { padding: var(--section) 0; position: relative; }
+        .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+        .icon {
+            font-family: "Material Symbols Rounded";
+            font-weight: normal; font-style: normal;
+            font-size: 1.25em; line-height: 1;
+            display: inline-block; vertical-align: middle;
+            letter-spacing: normal; text-transform: none; white-space: nowrap;
+            font-feature-settings: "liga"; -webkit-font-feature-settings: "liga";
+            font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
         }
-
-        .intensity-meter {
-            background: linear-gradient(90deg, #474746 0%, #ff535b 100%);
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        .fade-in {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-
-            .fade-in.visible {
-                opacity: 1;
-                transform: translateY(0);
-            }
-
-        .slide-in-left {
-            opacity: 0;
-            transform: translateX(-50px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-
-            .slide-in-left.visible {
-                opacity: 1;
-                transform: translateX(0);
-            }
-
-        .slide-in-right {
-            opacity: 0;
-            transform: translateX(50px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-
-            .slide-in-right.visible {
-                opacity: 1;
-                transform: translateX(0);
-            }
-
-        .scale-in {
-            opacity: 0;
-            transform: scale(0.9);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-
-            .scale-in.visible {
-                opacity: 1;
-                transform: scale(1);
-            }
-
-        .stagger-1 {
-            transition-delay: 0.1s;
-        }
-
-        .stagger-2 {
-            transition-delay: 0.2s;
-        }
-
-        .stagger-3 {
-            transition-delay: 0.3s;
-        }
-
-        .stagger-4 {
-            transition-delay: 0.4s;
-        }
-
-        .hover-lift {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-            .hover-lift:hover {
-                transform: translateY(-8px);
-                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-            }
-        /* 3D card tilt */
-        .tilt-card {
-            transform-style: preserve-3d;
-            transition: transform 0.15s ease;
-            will-change: transform;
-        }
-        /* Button ripple */
-        .btn-ripple {
-            position: relative;
-            overflow: hidden;
-        }
-
-            .btn-ripple .ripple {
-                position: absolute;
-                border-radius: 50%;
-                background: rgba(255,255,255,0.3);
-                transform: scale(0);
-                animation: ripple-anim 0.6s linear;
-                pointer-events: none;
-            }
-
-        @keyframes ripple-anim {
-            to {
-                transform: scale(4);
-                opacity: 0;
-            }
-        }
-        /* Video overlay */
-        .video-overlay-btn {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            background: rgba(0,0,0,0.45);
-            cursor: pointer;
-            transition: background 0.3s;
-            z-index: 10;
-        }
-
-            .video-overlay-btn:hover {
-                background: rgba(0,0,0,0.3);
-            }
-
-        .video-play-circle {
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            background: rgba(255,83,91,0.9);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            animation: pulse-play 2s infinite;
-            transition: transform 0.2s;
-        }
-
-        .video-overlay-btn:hover .video-play-circle {
-            transform: scale(1.1);
-        }
-
-        @keyframes pulse-play {
-            0%,100% {
-                box-shadow: 0 0 0 0 rgba(255,83,91,0.5);
-            }
-
-            50% {
-                box-shadow: 0 0 0 18px rgba(255,83,91,0);
-            }
-        }
-        /* Crowd indicator */
-        .crowd-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 16px;
-            border-radius: 50px;
-            font-size: 13px;
-            font-weight: 700;
-            border: 1.5px solid currentColor;
-        }
-        /* Sticky CTA rotating */
-        #stickyCta {
-            transition: opacity 0.4s ease, transform 0.4s ease;
-        }
-
-            #stickyCta.hide {
-                opacity: 0;
-                pointer-events: none;
-                transform: translateX(-50%) translateY(20px);
-            }
-
-        nav.scrolled {
-            background: rgba(10, 10, 10, 0.95) !important;
-            box-shadow: 0 4px 20px rgba(230, 57, 70, 0.2);
-        }
-
-        /* Mobile menu */
-        #mobileMenu {
-            transition: max-height 0.3s ease-out;
-            overflow: hidden;
-        }
-
-            #mobileMenu.open {
-                max-height: 300px;
-            }
-
-        /* Reduce animations on mobile for better performance */
-        @media (max-width: 768px) {
-            .fade-in, .slide-in-left, .slide-in-right, .scale-in {
-                transition: opacity 0.3s ease-out;
-                transform: none !important;
-            }
-
-            .hover-lift:hover {
-                transform: translateY(-4px);
-            }
-
-            #heroImg {
-                transform: none !important;
-            }
-        }
-
-        /* Consistent button states - Aggressive Dark Theme */
-        .btn-primary {
-            background: #7f1d1d;
-            color: white;
-            border: 2px solid #991b1b;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 6px rgba(127, 29, 29, 0.4);
-        }
-
-            .btn-primary:hover {
-                background: #0a0a0a;
-                color: white;
-                border: 2px solid #dc2626;
-                transform: translateY(-3px);
-                box-shadow: 0 6px 12px rgba(220, 38, 38, 0.6);
-            }
-
-            .btn-primary:active {
-                transform: translateY(0) scale(0.98);
-            }
-
-        .btn-secondary {
-            background: #111111;
-            color: white;
-            border: 2px solid #7f1d1d;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 6px rgba(127, 29, 29, 0.3);
-        }
-
-            .btn-secondary:hover {
-                background: #7f1d1d;
-                color: white;
-                border: 2px solid #dc2626;
-                transform: translateY(-3px);
-                box-shadow: 0 6px 12px rgba(220, 38, 38, 0.6);
-            }
-
-            .btn-secondary:active {
-                transform: translateY(0) scale(0.98);
-            }
-
-        /* Consistent link states */
-        a {
-            transition: all 0.3s ease;
-        }
-
-            a:active {
-                opacity: 0.7;
-            }
-
-        /* Floating WhatsApp Button */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 32px;
-            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
-            z-index: 1000;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            animation: pulse-whatsapp 2s infinite;
-        }
-
-            .whatsapp-float:hover {
-                transform: scale(1.1) translateY(-5px);
-                box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6);
-            }
-
-            .whatsapp-float:active {
-                transform: scale(0.95);
-            }
-
-        @keyframes pulse-whatsapp {
-            0%, 100% {
-                box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
-            }
-
-            50% {
-                box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6), 0 0 0 10px rgba(37, 211, 102, 0.1);
-            }
-        }
-
-        /* Responsive adjustments for mobile */
-        @media (max-width: 768px) {
-            .whatsapp-float {
-                bottom: 100px;
-                right: 20px;
-                width: 56px;
-                height: 56px;
-                font-size: 28px;
-            }
-
-            .developer-section {
-                padding: 1.2rem;
-            }
-
-            .dev-name {
-                font-size: 1rem;
-            }
-
-            .dev-link {
-                width: 32px;
-                height: 32px;
-            }
-
-                .dev-link svg {
-                    width: 16px;
-                    height: 16px;
-                }
-        }
-
-        /* Card hover consistency */
-        .card-hover {
-            transition: all 0.3s ease;
-        }
-
-            .card-hover:hover {
-                transform: translateY(-4px);
-                box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
-            }
-
-        /* Navigation active indicator */
-        .nav-link {
-            position: relative;
-            padding-bottom: 4px;
-            transition: color 0.3s ease;
-        }
-
-            .nav-link::after {
-                content: '';
-                position: absolute;
-                bottom: 0;
-                left: 0;
-                width: 0;
-                height: 4px;
-                background: #b91c1c;
-                transition: width 0.3s ease;
-            }
-
-            .nav-link:hover::after {
-                width: 100%;
-            }
-
-            .nav-link.active {
-                color: #b91c1c !important;
-            }
-
-                .nav-link.active::after {
-                    width: 100%;
-                }
-
-        /* Pricing catalog specific styles - Aggressive Dark Theme */
-        .pricing-card {
-            transition: all 0.4s ease;
-        }
-
-            .pricing-card:hover {
-                background: linear-gradient(135deg, #0d0d0d 0%, #1a0000 100%) !important;
-                border-color: #dc2626 !important;
-                transform: translateY(-8px);
-                box-shadow: 0 20px 40px rgba(220, 38, 38, 0.5);
-            }
-
-                .pricing-card:hover h3,
-                .pricing-card:hover p,
-                .pricing-card:hover span,
-                .pricing-card:hover li {
-                    color: #fef2f2 !important;
-                }
-
-                .pricing-card:hover .material-symbols-outlined {
-                    color: #dc2626 !important;
-                }
-
-        /* Modern button color scheme - Aggressive Blood Red to Black */
-        .pricing-btn {
-            background: #7f1d1d;
-            color: white;
-            font-weight: 900;
-            border: 2px solid #991b1b;
-            transition: all 0.3s ease;
-        }
-
-            .pricing-btn:hover {
-                background: #0a0a0a;
-                color: white;
-                border: 2px solid #dc2626;
-                box-shadow: 0 6px 12px rgba(220, 38, 38, 0.5);
-                transform: translateY(-2px);
-            }
-
-            .pricing-btn:active {
-                transform: scale(0.98);
-            }
-
-        /* Developer Section - Minimalist */
-        .developer-section {
-            margin-top: 0;
-            padding: 1.5rem;
-            background: rgba(0, 0, 0, 0.4);
-            border-radius: 10px;
-            border: 1px solid rgba(220, 38, 38, 0.2);
-            text-align: center;
-            transition: all 0.3s ease;
-        }
-
-            .developer-section:hover {
-                border-color: rgba(220, 38, 38, 0.4);
-                background: rgba(0, 0, 0, 0.5);
-            }
-
-        .dev-label {
-            font-size: 0.75rem;
-            color: #9ca3af;
+        .icon.fill { font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24; }
+
+        /* Type */
+        .display {
+            font-family: var(--font-display);
+            font-weight: 400;
             text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 0.5rem;
+            line-height: .95;
+            letter-spacing: .01em;
+            margin: 0;
         }
-
-        .dev-name {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #dc2626;
+        .h2 { font-size: clamp(2.4rem, 7vw, 4.5rem); }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: .6rem;
+            font-size: .75rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase;
+            color: var(--red-bright);
             margin-bottom: 1rem;
         }
+        .eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
+        .lead { color: var(--muted); font-size: clamp(1rem, 2.2vw, 1.125rem); max-width: 60ch; margin: 1rem 0 0; }
+        .accent { color: var(--red-bright); }
+        .outline-text { color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); }
+        .section-head { margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+        .section-head.center { text-align: center; }
+        .section-head.center .eyebrow::before { display: none; }
+        .section-head.center .lead { margin-left: auto; margin-right: auto; }
 
-        .dev-links {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            align-items: center;
+        /* Buttons */
+        .btn {
+            --b-bg: var(--red);
+            display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+            min-height: 52px; padding: .85rem 1.5rem;
+            border-radius: 999px;
+            font-weight: 700; font-size: .95rem; letter-spacing: .02em;
+            background: var(--b-bg); color: #fff;
+            border: 1px solid transparent;
+            transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .25s, border-color .25s;
+            position: relative; overflow: hidden; isolation: isolate;
+            -webkit-tap-highlight-color: transparent;
+            white-space: nowrap;
+        }
+        .btn-primary { box-shadow: 0 10px 30px -10px var(--red-glow), inset 0 1px 0 rgba(255,255,255,.18); }
+        .btn-primary::after {
+            content: ""; position: absolute; inset: 0; z-index: -1;
+            background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.25) 50%, transparent 70%);
+            transform: translateX(-120%); transition: transform .7s var(--ease);
+        }
+        .btn-ghost { --b-bg: rgba(255,255,255,.04); border-color: var(--line-strong); backdrop-filter: blur(8px); }
+        .btn-wa { --b-bg: var(--wa); color: #06260f; box-shadow: 0 10px 30px -12px rgba(37,211,102,.6); }
+        .btn-block { width: 100%; }
+        .btn-sm { min-height: 42px; padding: .55rem 1.1rem; font-size: .85rem; }
+        @media (hover: hover) {
+            .btn:hover { transform: translateY(-2px); }
+            .btn-primary:hover { background: var(--red-bright); box-shadow: 0 16px 40px -10px var(--red-glow); }
+            .btn-primary:hover::after { transform: translateX(120%); }
+            .btn-ghost:hover { border-color: var(--red-bright); background: rgba(225,29,42,.12); }
+        }
+        .btn:active { transform: scale(.97); }
+
+        .chip {
+            display: inline-flex; align-items: center; gap: .4rem;
+            padding: .45rem .9rem; border-radius: 999px;
+            background: rgba(255,255,255,.05); border: 1px solid var(--line);
+            font-size: .8rem; font-weight: 600; color: #e4e4e7;
         }
 
-        .dev-link {
-            width: 36px;
-            height: 36px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(220, 38, 38, 0.1);
-            border: 1px solid rgba(220, 38, 38, 0.3);
-            border-radius: 8px;
-            color: #dc2626;
-            transition: all 0.3s ease;
+        /* ==========================================================
+           NAV
+           ========================================================== */
+        .nav {
+            position: fixed; inset: 0 0 auto 0; z-index: 60;
+            height: var(--nav-h);
+            padding-top: env(safe-area-inset-top);
+            transition: background .3s, border-color .3s, backdrop-filter .3s;
+            border-bottom: 1px solid transparent;
+        }
+        .nav.scrolled {
+            background: rgba(11,11,12,.78);
+            backdrop-filter: saturate(160%) blur(16px);
+            -webkit-backdrop-filter: saturate(160%) blur(16px);
+            border-color: var(--line);
+        }
+        .nav-inner { height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+        .brand { display: flex; align-items: center; gap: .65rem; font-family: var(--font-display); font-size: 1.35rem; letter-spacing: .04em; }
+        .brand img { width: 38px; height: 38px; border-radius: 10px; object-fit: cover; background: var(--surface-2); }
+        .brand b { color: var(--red-bright); font-weight: 400; }
+        .nav-links { display: none; gap: .25rem; align-items: center; }
+        .nav-links a {
+            padding: .5rem .9rem; border-radius: 999px;
+            font-size: .875rem; font-weight: 600; color: #d4d4d8;
+            transition: color .2s, background .2s;
+        }
+        .nav-links a:hover { color: #fff; background: rgba(255,255,255,.06); }
+        .nav-links a.active { color: #fff; background: rgba(225,29,42,.18); }
+        .nav-cta { display: none; }
+        .menu-btn {
+            width: 46px; height: 46px; border-radius: 14px;
+            display: grid; place-items: center;
+            background: rgba(255,255,255,.06); border: 1px solid var(--line);
+            font-size: 1.3rem;
+        }
+        @media (min-width: 960px) {
+            .nav-links, .nav-cta { display: flex; }
+            .menu-btn { display: none; }
         }
 
-            .dev-link:hover {
-                background: #dc2626;
-                color: white;
-                transform: translateY(-2px);
-                box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4);
-            }
+        /* Mobile drawer */
+        .drawer {
+            position: fixed; inset: 0; z-index: 70;
+            background: rgba(8,8,9,.96);
+            backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+            display: flex; flex-direction: column;
+            padding: calc(env(safe-area-inset-top) + 1rem) var(--pad) calc(env(safe-area-inset-bottom) + 1.5rem);
+            opacity: 0; visibility: hidden;
+            transition: opacity .3s var(--ease), visibility .3s;
+        }
+        .drawer.open { opacity: 1; visibility: visible; }
+        .drawer-top { display: flex; justify-content: space-between; align-items: center; height: 52px; }
+        .drawer nav { display: flex; flex-direction: column; margin-top: 2rem; }
+        .drawer nav a {
+            font-family: var(--font-display); font-size: clamp(2.4rem, 11vw, 3.2rem); text-transform: uppercase;
+            padding: .35rem 0; border-bottom: 1px solid var(--line);
+            display: flex; justify-content: space-between; align-items: center;
+            transform: translateY(16px); opacity: 0;
+            transition: transform .45s var(--ease), opacity .45s var(--ease), color .2s;
+        }
+        .drawer nav a .icon { font-size: 1.6rem; color: var(--dim); }
+        .drawer nav a:active, .drawer nav a:hover { color: var(--red-bright); }
+        .drawer.open nav a { transform: none; opacity: 1; }
+        .drawer.open nav a:nth-child(2) { transition-delay: .04s; }
+        .drawer.open nav a:nth-child(3) { transition-delay: .08s; }
+        .drawer.open nav a:nth-child(4) { transition-delay: .12s; }
+        .drawer.open nav a:nth-child(5) { transition-delay: .16s; }
+        .drawer.open nav a:nth-child(6) { transition-delay: .2s; }
+        .drawer-foot { margin-top: auto; display: grid; gap: .75rem; }
+        body.locked { overflow: hidden; }
 
-            .dev-link svg {
-                width: 18px;
-                height: 18px;
-            }
+        /* ==========================================================
+           HERO
+           ========================================================== */
+        .hero {
+            position: relative; min-height: 100vh; min-height: 100svh;
+            display: flex; align-items: flex-end;
+            padding: calc(var(--nav-h) + 2rem) 0 clamp(2.5rem, 6vw, 4.5rem);
+            overflow: hidden; isolation: isolate;
+        }
+        .hero-media { position: absolute; inset: 0; z-index: -2; }
+        .hero-media img { width: 100%; height: 115%; object-fit: cover; object-position: center; filter: grayscale(1) contrast(1.15) brightness(.55); will-change: transform; }
+        .hero::before {
+            content: ""; position: absolute; inset: 0; z-index: -1;
+            background:
+                radial-gradient(90% 60% at 85% 10%, rgba(225,29,42,.35), transparent 60%),
+                linear-gradient(180deg, rgba(11,11,12,.55) 0%, rgba(11,11,12,.25) 35%, rgba(11,11,12,.92) 80%, var(--bg) 100%);
+        }
+        .hero::after { /* subtle grid */
+            content: ""; position: absolute; inset: 0; z-index: -1; opacity: .25;
+            background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+            background-size: 64px 64px;
+            mask-image: radial-gradient(70% 60% at 50% 40%, #000 20%, transparent 75%);
+            -webkit-mask-image: radial-gradient(70% 60% at 50% 40%, #000 20%, transparent 75%);
+        }
+        .status {
+            display: inline-flex; align-items: center; gap: .55rem;
+            padding: .45rem .9rem .45rem .7rem; border-radius: 999px;
+            background: rgba(0,0,0,.45); border: 1px solid var(--line-strong);
+            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+            font-size: .78rem; font-weight: 600; color: #e4e4e7;
+            margin-bottom: 1.4rem;
+        }
+        .status .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--dim); position: relative; flex: none; }
+        .status.open .dot { background: var(--green); }
+        .status.open .dot::after {
+            content: ""; position: absolute; inset: -4px; border-radius: 50%;
+            border: 2px solid var(--green); opacity: .6; animation: ping 1.8s var(--ease) infinite;
+        }
+        @keyframes ping { 0% { transform: scale(.6); opacity: .8; } 100% { transform: scale(1.8); opacity: 0; } }
 
-        /* Sticky CTA button */
-        .sticky-cta-desktop {
-            position: fixed;
-            bottom: 30px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);
-            color: white;
-            padding: 16px 32px;
-            border-radius: 50px;
-            border: 2px solid #dc2626;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-weight: 900;
-            font-size: 14px;
-            letter-spacing: 1px;
-            box-shadow: 0 8px 20px rgba(127, 29, 29, 0.6);
-            transition: all 0.3s ease;
-            z-index: 40;
+        .hero h1 {
+            font-size: .82rem; font-weight: 700; letter-spacing: .24em; text-transform: uppercase;
+            color: var(--muted); margin: 0 0 .9rem;
+        }
+        .hero-title { font-size: clamp(3.6rem, 15vw, 9.5rem); line-height: .86; }
+        .hero-title > span { display: block; }
+        .hero-sub { font-size: clamp(1.05rem, 2.6vw, 1.3rem); color: #d4d4d8; max-width: 36ch; margin: 1.4rem 0 0; }
+        .hero-sub strong { color: #fff; }
+        .hero-actions { display: flex; flex-direction: column; gap: .75rem; margin-top: 2rem; }
+        .hero-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+        @media (min-width: 560px) { .hero-actions { flex-direction: row; } }
+
+        .stats {
+            margin-top: clamp(2.5rem, 6vw, 4rem);
+            display: grid; grid-template-columns: repeat(2, 1fr);
+            border: 1px solid var(--line); border-radius: var(--radius);
+            background: rgba(18,18,20,.6); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+            overflow: hidden;
+        }
+        .stat { padding: 1.1rem 1.2rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+        .stat:nth-child(2n) { border-right: 0; }
+        .stat:nth-child(n+3) { border-bottom: 0; }
+        .stat strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1; }
+        .stat strong small { font-size: .5em; color: var(--muted); margin-left: .15em; }
+        .stat span { font-size: .78rem; color: var(--muted); font-weight: 500; }
+        @media (min-width: 760px) {
+            .stats { grid-template-columns: repeat(4, 1fr); }
+            .stat { border-bottom: 0; }
+            .stat:nth-child(2n) { border-right: 1px solid var(--line); }
+            .stat:last-child { border-right: 0; }
         }
 
-            .sticky-cta-desktop:hover {
-                background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
-                transform: translateX(-50%) translateY(-4px);
-                box-shadow: 0 12px 30px rgba(220, 38, 38, 0.8);
-            }
+        /* Marquee */
+        .marquee { border-block: 1px solid var(--line); background: var(--red); overflow: hidden; position: relative; transform: rotate(-1.2deg); margin: 1rem -2rem; }
+        .marquee-track { display: flex; width: max-content; animation: marquee 28s linear infinite; }
+        .marquee-track span {
+            font-family: var(--font-display); font-size: clamp(1.4rem, 4vw, 2rem); text-transform: uppercase;
+            padding: .7rem 1.25rem; white-space: nowrap; color: #fff;
+            display: inline-flex; align-items: center; gap: 2.5rem;
+        }
+        .marquee-track span::after { content: "✦"; font-size: .7em; opacity: .7; }
+        @keyframes marquee { to { transform: translateX(-50%); } }
 
-        @media (max-width: 768px) {
-            .sticky-cta-desktop {
-                display: none;
-            }
+        /* ==========================================================
+           ABOUT / WHY US
+           ========================================================== */
+        .about-grid { display: grid; gap: 2.5rem; }
+        .about-quote {
+            font-family: var(--font-display); text-transform: uppercase;
+            font-size: clamp(2.2rem, 6.5vw, 4rem); line-height: .98; margin: 0;
+        }
+        .about-copy p { color: var(--muted); margin: 0 0 1rem; font-size: 1.05rem; }
+        .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: .65rem; margin-top: 2.5rem; }
+        @media (min-width: 760px) { .features { grid-template-columns: repeat(4, 1fr); gap: .85rem; margin-top: 3rem; } }
+        .feature {
+            display: flex; flex-direction: column; align-items: flex-start; gap: .75rem;
+            padding: 1rem; border-radius: var(--radius-sm);
+            background: var(--surface); border: 1px solid var(--line);
+            transition: border-color .25s, transform .25s var(--ease), background .25s;
+        }
+        .feature .ico {
+            width: 42px; height: 42px; flex: none; border-radius: 12px;
+            display: grid; place-items: center;
+            background: rgba(225,29,42,.12); color: var(--red-bright); font-size: 1.15rem;
+        }
+        .feature b { font-weight: 700; font-size: .92rem; line-height: 1.3; }
+        @media (min-width: 1000px) { .feature { flex-direction: row; align-items: center; padding: 1.05rem 1.15rem; } }
+        @media (hover: hover) { .feature:hover { border-color: rgba(225,29,42,.5); transform: translateY(-2px); background: var(--surface-2); } }
+        @media (min-width: 900px) { .about-grid { grid-template-columns: 1.1fr 1fr; align-items: end; gap: 4rem; } }
+
+        /* ==========================================================
+           PROGRAMS
+           ========================================================== */
+        .head-row { display: flex; flex-direction: column; gap: 1rem; }
+        @media (min-width: 900px) { .head-row { flex-direction: row; justify-content: space-between; align-items: flex-end; } .head-row .lead { text-align: right; max-width: 38ch; } }
+
+        .programs {
+            display: grid; grid-auto-flow: column; grid-auto-columns: 84%;
+            gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory;
+            margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad) 1rem;
+            scrollbar-width: none;
+        }
+        .programs::-webkit-scrollbar { display: none; }
+        @media (min-width: 640px) { .programs { grid-auto-columns: 60%; } }
+        @media (min-width: 960px) { .programs { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); overflow: visible; margin: 0; padding: 0; } }
+
+        .program {
+            position: relative; scroll-snap-align: start;
+            min-height: 460px; border-radius: var(--radius); overflow: hidden; isolation: isolate;
+            display: flex; flex-direction: column; justify-content: flex-end;
+            padding: 1.5rem;
+            background: linear-gradient(160deg, #2a1012, #111 60%);
+            border: 1px solid var(--line);
+        }
+        .program img {
+            position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2;
+            filter: grayscale(1) brightness(.6); transition: transform .8s var(--ease), filter .6s;
+        }
+        .program::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 25%, rgba(0,0,0,.6) 55%, rgba(0,0,0,.95)); }
+        .program .num { position: absolute; top: 1.25rem; left: 1.5rem; font-family: var(--font-display); font-size: 1rem; color: rgba(255,255,255,.6); letter-spacing: .08em; }
+        .program .tag { position: absolute; top: 1.1rem; right: 1.1rem; }
+        .program h3 { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; font-size: clamp(2rem, 5vw, 2.5rem); line-height: 1; margin: 0 0 .6rem; }
+        .program p { color: #d4d4d8; margin: 0 0 1.25rem; font-size: .98rem; }
+        .meter { display: flex; gap: 4px; margin-bottom: .6rem; }
+        .meter i { flex: 1; height: 5px; border-radius: 3px; background: rgba(255,255,255,.15); }
+        .meter i.on { background: var(--red-bright); box-shadow: 0 0 10px var(--red-glow); }
+        .meter-label { display: flex; justify-content: space-between; font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+        .meter-label b { color: #fff; }
+        @media (hover: hover) {
+            .program:hover img { transform: scale(1.06); filter: grayscale(0) brightness(.65); }
+        }
+        .swipe-hint { display: flex; align-items: center; gap: .4rem; font-size: .8rem; color: var(--dim); margin-top: .5rem; }
+        @media (min-width: 960px) { .swipe-hint { display: none; } }
+
+        /* ==========================================================
+           VIDEO
+           ========================================================== */
+        .video-wrap {
+            position: relative; border-radius: var(--radius); overflow: hidden;
+            border: 1px solid var(--line); background: var(--surface);
+            aspect-ratio: 16 / 9; max-width: 1000px; margin: 0 auto;
+            box-shadow: 0 40px 80px -30px rgba(225,29,42,.35);
+        }
+        .video-wrap video { width: 100%; height: 100%; object-fit: cover; }
+        .video-overlay {
+            position: absolute; inset: 0; z-index: 2;
+            display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem;
+            background: radial-gradient(circle at center, rgba(0,0,0,.25), rgba(0,0,0,.65));
+            font-weight: 700; letter-spacing: .2em; font-size: .78rem; text-transform: uppercase;
+        }
+        .play {
+            width: clamp(68px, 14vw, 92px); aspect-ratio: 1; border-radius: 50%;
+            display: grid; place-items: center; background: var(--red); font-size: 2.4rem;
+            box-shadow: 0 0 0 0 var(--red-glow); animation: pulse 2.2s infinite;
+            transition: transform .25s var(--ease);
+        }
+        .video-overlay:hover .play { transform: scale(1.08); }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 var(--red-glow); } 70% { box-shadow: 0 0 0 22px rgba(225,29,42,0); } 100% { box-shadow: 0 0 0 0 rgba(225,29,42,0); } }
+        .video-fallback { position: absolute; inset: 0; display: none; place-items: center; text-align: center; padding: 2rem; background: var(--surface); }
+        .video-fallback .icon { font-size: 3rem; color: var(--red-bright); margin-bottom: .5rem; }
+
+        /* ==========================================================
+           MEMBERSHIP
+           ========================================================== */
+        .pricing-section { background: var(--bg-2); border-block: 1px solid var(--line); overflow: hidden; }
+        .pricing-section::before {
+            content: "PRICING"; position: absolute; top: clamp(1rem, 4vw, 2.5rem); left: 50%; transform: translateX(-50%);
+            font-family: var(--font-display); font-size: clamp(5rem, 22vw, 16rem); line-height: 1;
+            color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.05); pointer-events: none; white-space: nowrap;
+        }
+        .toggle {
+            display: inline-grid; grid-template-columns: 1fr 1fr; position: relative;
+            padding: 5px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line);
+            margin-top: 1.75rem;
+        }
+        .toggle button {
+            position: relative; z-index: 1; padding: .7rem 1.3rem; border-radius: 999px;
+            font-weight: 700; font-size: .88rem; color: var(--muted); transition: color .25s;
+            display: inline-flex; align-items: center; gap: .4rem; justify-content: center;
+        }
+        .toggle button[aria-pressed="true"] { color: #fff; }
+        .toggle .save { font-size: .68rem; padding: .15rem .45rem; border-radius: 999px; background: rgba(34,197,94,.15); color: #4ade80; }
+        .toggle .pill {
+            position: absolute; top: 5px; bottom: 5px; left: 5px; width: calc(50% - 5px);
+            border-radius: 999px; background: var(--red); transition: transform .35s var(--ease);
+            box-shadow: 0 6px 20px -6px var(--red-glow);
+        }
+        .toggle[data-period="3"] .pill { transform: translateX(100%); }
+
+        .plans { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+        @media (min-width: 640px) { .plans { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1100px) { .plans { grid-template-columns: repeat(4, 1fr); } }
+        .plan {
+            position: relative; display: flex; flex-direction: column;
+            padding: 1.6rem; border-radius: var(--radius);
+            background: var(--surface); border: 1px solid var(--line);
+            transition: transform .3s var(--ease), border-color .3s, box-shadow .3s;
+        }
+        @media (hover: hover) { .plan:hover { transform: translateY(-6px); border-color: rgba(225,29,42,.55); box-shadow: 0 30px 60px -30px var(--red-glow); } }
+        .plan.featured {
+            background: linear-gradient(180deg, rgba(225,29,42,.16), var(--surface) 55%);
+            border-color: rgba(225,29,42,.6);
+            box-shadow: 0 30px 60px -30px var(--red-glow);
+        }
+        .plan .badge {
+            position: absolute; top: -12px; right: 1.25rem;
+            padding: .3rem .75rem; border-radius: 999px; background: var(--red);
+            font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+        }
+        .plan-kicker { font-size: .72rem; font-weight: 700; letter-spacing: .2em; color: var(--muted); text-transform: uppercase; }
+        .plan h3 { font-family: var(--font-display); font-weight: 400; font-size: 2.1rem; text-transform: uppercase; margin: .25rem 0 1rem; line-height: 1; }
+        .price { display: flex; align-items: flex-start; gap: .25rem; line-height: 1; }
+        .price .cur { font-weight: 700; font-size: 1rem; margin-top: .45rem; color: var(--muted); }
+        .price .amt { font-family: var(--font-display); font-size: 4rem; transition: opacity .2s; }
+        .price .per { align-self: flex-end; margin-bottom: .55rem; color: var(--muted); font-size: .85rem; font-weight: 600; }
+        .price-note { font-size: .8rem; color: var(--dim); margin: .4rem 0 1.25rem; min-height: 1.3em; }
+        .price-note.good { color: #4ade80; }
+        .plan ul { list-style: none; margin: 0 0 1.5rem; padding: 1.25rem 0 0; border-top: 1px solid var(--line); display: grid; gap: .7rem; }
+        .plan li { display: flex; align-items: center; gap: .6rem; font-size: .92rem; font-weight: 500; color: #e4e4e7; }
+        .plan li .icon { color: var(--red-bright); font-size: 1.1rem; }
+        .plan .btn { margin-top: auto; }
+
+        .extras { display: grid; gap: 1rem; margin-top: 1.5rem; }
+        @media (min-width: 900px) { .extras { grid-template-columns: 1fr 2fr; } }
+        .extra-card { border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); padding: 1.5rem; }
+        .extra-card h4 { margin: 0 0 1rem; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+        .reg { display: flex; flex-direction: column; justify-content: center; background: repeating-linear-gradient(-45deg, rgba(225,29,42,.07) 0 10px, transparent 10px 20px), var(--surface); }
+        .reg strong { font-family: var(--font-display); font-weight: 400; font-size: 3rem; line-height: 1; }
+        .reg p { margin: .5rem 0 0; color: var(--muted); font-size: .88rem; }
+        .walkin { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+        @media (min-width: 560px) { .walkin { grid-template-columns: repeat(4, 1fr); } }
+        .walkin div { padding: 1rem; border-radius: var(--radius-sm); background: var(--bg-2); border: 1px solid var(--line); text-align: center; }
+        .walkin span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .14em; color: var(--muted); }
+        .walkin b { font-family: var(--font-display); font-weight: 400; font-size: 2rem; color: var(--red-bright); line-height: 1.2; }
+
+        .promo-line {
+            margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem; align-items: flex-start;
+            padding: 1.25rem 1.5rem; border-radius: var(--radius); border: 1px dashed var(--line-strong);
+        }
+        .promo-line p { margin: 0; display: flex; align-items: center; gap: .6rem; font-weight: 600; }
+        .promo-line p .icon { color: var(--red-bright); }
+        .promo-line div { display: flex; flex-wrap: wrap; gap: .6rem; }
+        @media (min-width: 760px) { .promo-line { flex-direction: row; justify-content: space-between; align-items: center; } }
+
+        /* ==========================================================
+           TRIAL CTA
+           ========================================================== */
+        .trial {
+            position: relative; overflow: hidden; isolation: isolate;
+            border-radius: calc(var(--radius) + 6px);
+            padding: clamp(2.25rem, 6vw, 4rem) clamp(1.5rem, 5vw, 4rem);
+            background: linear-gradient(135deg, #b5121d 0%, #7f1d1d 55%, #2a0a0c 100%);
+            display: grid; gap: 2rem; align-items: center;
+        }
+        .trial::before {
+            content: "RM5"; position: absolute; right: -4%; top: -8%; z-index: -1;
+            font-family: var(--font-display); font-size: clamp(10rem, 38vw, 22rem); line-height: 1;
+            color: rgba(0,0,0,.18);
+        }
+        .trial .eyebrow { color: #fff; }
+        .trial p { color: rgba(255,255,255,.85); margin: 1rem 0 0; max-width: 46ch; }
+        .trial-actions { display: flex; flex-direction: column; gap: .75rem; }
+        .trial .btn-primary { background: #fff; color: #7f1d1d; box-shadow: 0 14px 30px -12px rgba(0,0,0,.6); }
+        .trial .btn-ghost { border-color: rgba(255,255,255,.4); }
+        @media (min-width: 900px) { .trial { grid-template-columns: 1.5fr 1fr; } }
+        @media (hover: hover) { .trial .btn-primary:hover { background: #fff; } }
+
+        /* ==========================================================
+           REVIEWS
+           ========================================================== */
+        .rating { display: inline-flex; align-items: center; gap: .75rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem; }
+        .stars { color: #facc15; display: inline-flex; }
+        .stars .icon { font-size: 1.25rem; }
+        .rating b { font-family: var(--font-display); font-weight: 400; font-size: 1.8rem; }
+        .rating > span:not(.stars) { color: var(--muted); font-size: .9rem; }
+        .reviews { display: grid; gap: 1rem; }
+        @media (min-width: 860px) { .reviews { grid-template-columns: repeat(3, 1fr); } }
+        .review {
+            position: relative; padding: 1.75rem 1.5rem 1.5rem; border-radius: var(--radius);
+            background: var(--surface); border: 1px solid var(--line);
+            display: flex; flex-direction: column; gap: 1rem;
+        }
+        .review::before { content: "\201C"; position: absolute; top: .3rem; right: 1.1rem; font-family: var(--font-display); font-size: 5rem; line-height: 1; color: rgba(225,29,42,.3); }
+        .review p { margin: 0; color: #e4e4e7; font-size: 1.02rem; }
+        .review footer { margin-top: auto; display: flex; align-items: center; gap: .75rem; }
+        .avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--red), var(--red-deep)); font-weight: 800; }
+        .review footer small { display: block; color: var(--dim); font-size: .78rem; }
+
+        /* ==========================================================
+           HOURS + FAQ
+           ========================================================== */
+        .info-grid { display: grid; gap: 2.5rem; }
+        @media (min-width: 960px) { .info-grid { grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; } }
+        .hours { border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+        .hours-row { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem 1rem; padding: 1.15rem 1.35rem; border-bottom: 1px solid var(--line); }
+        .hours-row.head { font-size: .7rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); background: rgba(255,255,255,.02); }
+        .hours-day { grid-column: 1 / -1; font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; gap: .5rem; }
+        .hours-day .today { font-size: .65rem; font-weight: 800; letter-spacing: .12em; padding: .15rem .5rem; border-radius: 999px; background: var(--red); display: none; }
+        .hours-row.is-today .today { display: inline-block; }
+        .hours-row.is-today { background: rgba(225,29,42,.06); }
+        .hours-row dt { font-size: .72rem; color: var(--dim); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+        .hours-row dd { margin: 0; font-weight: 700; }
+        .hours-row dd.members { color: var(--red-bright); }
+        .hours-note { padding: 1rem 1.35rem; font-size: .85rem; color: var(--muted); display: flex; gap: .5rem; align-items: flex-start; }
+        .hours-note .icon { color: #facc15; font-size: 1.1rem; margin-top: .1rem; }
+        .hours-pair { display: grid; gap: .1rem; }
+        .hours-cols { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+        .faq { display: grid; gap: .65rem; }
+        .faq details { border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--line); transition: border-color .25s, background .25s; }
+        .faq details[open] { border-color: rgba(225,29,42,.45); background: var(--surface-2); }
+        .faq summary {
+            list-style: none; cursor: pointer; padding: 1.1rem 1.25rem;
+            display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+            font-weight: 700; font-size: 1rem;
+        }
+        .faq summary::-webkit-details-marker { display: none; }
+        .faq summary .icon { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.06); transition: transform .3s var(--ease), background .3s; }
+        .faq details[open] summary .icon { transform: rotate(180deg); background: var(--red); }
+        .faq details p { margin: 0; padding: 0 1.25rem 1.2rem; color: var(--muted); }
+
+        /* ==========================================================
+           CONTACT
+           ========================================================== */
+        .contact-grid { display: grid; gap: 2rem; }
+        @media (min-width: 960px) { .contact-grid { grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: stretch; } }
+        .contact-list { display: grid; gap: .75rem; margin: 2rem 0; }
+        .contact-item {
+            display: flex; gap: 1rem; align-items: center;
+            padding: 1rem 1.15rem; border-radius: var(--radius-sm);
+            background: var(--surface); border: 1px solid var(--line);
+            transition: border-color .25s;
+        }
+        a.contact-item:hover { border-color: rgba(225,29,42,.5); }
+        .contact-item .ico { width: 44px; height: 44px; border-radius: 12px; flex: none; display: grid; place-items: center; background: rgba(225,29,42,.12); color: var(--red-bright); font-size: 1.2rem; }
+        .contact-item small { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+        .contact-item b { font-weight: 700; font-size: 1rem; }
+        .contact-item .go { margin-left: auto; color: var(--dim); }
+        .join-grid { display: grid; gap: .6rem; }
+        @media (min-width: 560px) { .join-grid { grid-template-columns: 1fr 1fr; } .join-grid .btn:first-child { grid-column: 1 / -1; } }
+        .map {
+            position: relative; min-height: 360px; border-radius: var(--radius); overflow: hidden;
+            border: 1px solid var(--line); background: var(--surface);
+        }
+        .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(1) invert(.92) contrast(.9) hue-rotate(180deg); }
+        .map .btn { position: absolute; left: 1rem; bottom: 1rem; z-index: 2; }
+
+        /* ==========================================================
+           FOOTER
+           ========================================================== */
+        .footer { border-top: 1px solid var(--line); padding: 3rem 0 2rem; background: #070708; }
+        .footer-top { display: grid; gap: 2rem; }
+        @media (min-width: 860px) { .footer-top { grid-template-columns: 1.4fr 1fr 1fr; } }
+        .footer p { color: var(--muted); font-size: .9rem; margin: .75rem 0 0; max-width: 36ch; }
+        .footer h5 { margin: 0 0 .9rem; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); }
+        .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
+        .footer ul a { color: #d4d4d8; font-size: .92rem; }
+        .footer ul a:hover { color: var(--red-bright); }
+        .socials { display: flex; gap: .5rem; margin-top: 1.25rem; }
+        .socials a { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); transition: background .2s, border-color .2s; }
+        .socials a:hover { background: var(--red); border-color: var(--red); }
+        .socials svg { width: 18px; height: 18px; }
+        .footer-bottom {
+            margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+            display: flex; flex-direction: column; gap: .75rem; justify-content: space-between;
+            font-size: .8rem; color: var(--dim);
+        }
+        .footer-bottom a { color: #d4d4d8; display: inline-flex; align-items: center; gap: .35rem; }
+        .footer-bottom a:hover { color: var(--red-bright); }
+        .footer-bottom .dev { display: inline-flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+        .footer-bottom .dev svg { width: 15px; height: 15px; }
+        @media (min-width: 760px) { .footer-bottom { flex-direction: row; align-items: center; } }
+
+        /* ==========================================================
+           FLOATING ACTIONS
+           ========================================================== */
+        /* Mobile bottom action bar */
+        .action-bar {
+            position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
+            display: grid; grid-template-columns: auto 1fr; gap: .5rem;
+            padding: .65rem var(--pad) calc(.65rem + env(safe-area-inset-bottom));
+            background: rgba(11,11,12,.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid var(--line);
+            transform: translateY(110%); transition: transform .4s var(--ease);
+        }
+        .action-bar.show { transform: none; }
+        .action-bar .call { width: 52px; padding: 0; }
+        @media (min-width: 960px) { .action-bar { display: none; } }
+        @media (max-width: 959px) { body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); } }
+
+        /* Desktop floating WhatsApp */
+        .wa-float {
+            position: fixed; right: 28px; bottom: 28px; z-index: 55;
+            display: none; align-items: center; gap: .6rem;
+            padding: .8rem 1.2rem .8rem .9rem; border-radius: 999px;
+            background: var(--wa); color: #06260f; font-weight: 800; font-size: .9rem;
+            box-shadow: 0 14px 34px -10px rgba(37,211,102,.6);
+            transform: translateY(calc(100% + 40px)); transition: transform .4s var(--ease);
+        }
+        .wa-float.show { transform: none; }
+        .wa-float svg { width: 22px; height: 22px; }
+        @media (min-width: 960px) { .wa-float { display: inline-flex; } }
+
+        /* ==========================================================
+           REVEAL ANIMATIONS
+           ========================================================== */
+        .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+        .js .reveal.in { opacity: 1; transform: none; }
+        .js .reveal.d1 { transition-delay: .08s; }
+        .js .reveal.d2 { transition-delay: .16s; }
+        .js .reveal.d3 { transition-delay: .24s; }
+        .js .reveal.d4 { transition-delay: .32s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+            .js .reveal { opacity: 1; transform: none; }
         }
     </style>
+    <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="bg-background text-on-surface font-['Epilogue'] selection:bg-primary-container selection:text-on-primary-container">
-    <div class="fixed inset-0 noise-overlay z-[100]"></div>
 
-    <nav id="navbar" class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md border-b border-white/10 shadow-[4px_4px_0px_0px_rgba(230,57,70,1)] transition-all duration-300">
-        <div class="px-6 py-4">
-            <div class="flex justify-between items-center">
-                <div class="flex items-center gap-2">
-                    <img alt="19 BULL GYM LOGO" class="h-8 md:h-10 object-contain" src="logo.jpeg" loading="lazy" />
-                    <span class="text-xl md:text-2xl font-black italic tracking-tighter text-red-600">19 BULL GYM</span>
-                </div>
-                <div class="hidden md:flex gap-8 items-center">
-                    <a class="nav-link font-black tracking-tighter uppercase text-white active" href="#" data-section="home">HOME</a>
-                    <a class="nav-link font-black tracking-tighter uppercase text-white" href="#programs" data-section="programs">PROGRAMS</a>
-                    <a class="nav-link font-black tracking-tighter uppercase text-white" href="#membership" data-section="membership">MEMBERSHIP</a>
-                    <a class="nav-link font-black tracking-tighter uppercase text-white" href="#contact" data-section="contact">CONTACT</a>
-                </div>
-                <div class="flex items-center gap-4">
-                    <a href="#membership" class="btn-primary hidden md:inline-block font-bold py-2 px-6 uppercase tracking-tighter rounded-xl text-sm md:text-base">TRAIN NOW</a>
-                    <button id="menuToggle" class="md:hidden text-white text-3xl" onclick="toggleMobileMenu()" aria-label="Toggle menu">
-                        <span class="material-symbols-outlined">menu</span>
-                    </button>
-                </div>
-            </div>
-            <!-- Mobile Menu -->
-            <div id="mobileMenu" class="md:hidden max-h-0 overflow-hidden">
-                <div class="flex flex-col gap-4 py-4 border-t border-white/10 mt-4">
-                    <a class="nav-link font-bold uppercase text-white active py-2" href="#" data-section="home" onclick="toggleMobileMenu()">HOME</a>
-                    <a class="nav-link font-bold uppercase text-white py-2" href="#programs" data-section="programs" onclick="toggleMobileMenu()">PROGRAMS</a>
-                    <a class="nav-link font-bold uppercase text-white py-2" href="#membership" data-section="membership" onclick="toggleMobileMenu()">MEMBERSHIP</a>
-                    <a class="nav-link font-bold uppercase text-white py-2" href="#contact" data-section="contact" onclick="toggleMobileMenu()">CONTACT</a>
-                    <a href="#membership" class="btn-primary font-bold py-3 px-6 text-center rounded-xl uppercase" onclick="toggleMobileMenu()">TRAIN NOW</a>
-                </div>
-            </div>
-        </div>
-    </nav>
+<body>
 
-    <header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
-        <div class="absolute inset-0 z-0">
-            <div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
-            <img id="heroImg" class="w-full h-full object-cover grayscale opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-BUZXelmjSxae4qRYueEQgkAeXqtSNzcZ1q7TCGcgydjRLVs77E5hkJUPHooZcK_hbfVNWZdc7WmKL5fQlFDVYGfvxKzgjpXw2-I6p_uNITehbQ1IGsKRmqefbbXkUNDdXmLCIfSSYDvrKy2a3o5FvLp0eLLrN4P0q7kf6PhTqIZHRFwtRWnd1cocY2WlUBSmw7HzY72F44af13wiSWKhO1JqRly97soqUbsiweA2Mmm2FqNTBLaZ5MVPpN5olKXVVe-NIfRSASs" loading="lazy" alt="Bull Gym interior" />
-        </div>
-        <div class="container mx-auto px-6 relative z-20">
-            <div class="max-w-4xl">
-                <p class="text-primary-container tracking-[0.3em] font-bold mb-4 uppercase fade-in">KUALA LUMPUR — MALAYSIA</p>
-                <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-wide mb-3 fade-in stagger-1 text-white uppercase">Bull Gym 19 Kuala Lumpur</h1>
-                <p class="text-xl sm:text-2xl md:text-3xl font-bold text-primary-container mb-3 fade-in stagger-1">Affordable Gym Membership From RM60/Month</p>
-                <p class="text-base md:text-lg text-gray-300 mb-5 fade-in stagger-2">Strength Training &bull; Weight Loss &bull; Personal Coaching</p>
-                <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-6 fade-in stagger-2 italic">NO EXCUSES. JUST IRON.</h2>
-                <div class="flex flex-col md:flex-row gap-4 fade-in stagger-3">
-                    <a class="btn-primary px-8 py-4 font-bold text-lg text-center rounded-xl btn-ripple" href="#membership">START TRAINING</a>
-                    <a class="btn-secondary px-8 py-4 font-bold text-lg text-center rounded-xl btn-ripple" href="#trial">Try for RM5</a>
-                </div>
-                <div class="flex flex-wrap gap-4 mt-10 fade-in stagger-4">
-                    <span class="bg-surface-container px-4 py-2 text-sm font-semibold rounded-xl">Fat Loss Program</span>
-                    <span class="bg-surface-container px-4 py-2 text-sm font-semibold rounded-xl">Strength Training</span>
-                    <span class="bg-surface-container px-4 py-2 text-sm font-semibold rounded-xl">Personal Coaching</span>
-                </div>
-                <div class="mt-6 fade-in stagger-4">
-                    <span id="crowdBadge" class="crowd-badge"></span>
-                </div>
-            </div>
-        </div>
-        <div class="absolute bottom-10 right-10 hidden md:block">
-            <span class="material-symbols-outlined text-6xl text-outline-variant animate-bounce">south</span>
+    <!-- ================= NAV ================= -->
+    <header class="nav" id="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand" aria-label="19 Bull Gym home">
+                <img src="logo.jpeg" alt="" width="38" height="38" />
+                <span>19 <b>Bull</b> Gym</span>
+            </a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#home" data-section="home" class="active">Home</a>
+                <a href="#programs" data-section="programs">Programs</a>
+                <a href="#membership" data-section="membership">Membership</a>
+                <a href="#hours" data-section="hours">Hours &amp; FAQ</a>
+                <a href="#contact" data-section="contact">Contact</a>
+            </nav>
+            <a href="#membership" class="btn btn-primary btn-sm nav-cta">Train now <span class="icon">arrow_forward</span></a>
+            <button class="menu-btn" id="menuOpen" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+                <span class="icon">menu</span>
+            </button>
         </div>
     </header>
 
-    <section class="py-24 bg-surface-container-low">
-        <div class="max-w-4xl mx-auto text-center px-6">
-            <h2 class="text-4xl md:text-5xl font-bold mb-6 fade-in">More Than Just a Gym</h2>
-            <p class="text-gray-400 mb-6 fade-in stagger-1">At 19 Bull Gym, we believe fitness is not just about looking good — it's about feeling confident, strong, and healthy every day.</p>
-            <p class="text-gray-400 fade-in stagger-2">We created this gym to help everyday people transform their lives through fitness. Whether you're a beginner or experienced, you'll feel welcome here.</p>
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer" aria-hidden="true">
+        <div class="drawer-top">
+            <a href="#home" class="brand" data-close>
+                <img src="logo.jpeg" alt="" width="38" height="38" />
+                <span>19 <b>Bull</b> Gym</span>
+            </a>
+            <button class="menu-btn" id="menuClose" aria-label="Close menu"><span class="icon">close</span></button>
         </div>
-    </section>
-
-    <section class="py-20 bg-surface-container-low text-center" id="promo">
-        <h2 class="text-4xl md:text-5xl font-bold mb-6 fade-in">NO FLUFF. NO GIMMICKS. JUST RESULTS.</h2>
-        <p class="max-w-2xl mx-auto text-gray-400 mb-10 fade-in stagger-1">Real equipment. Real coaching. Real results. Memberships from RM60/month.</p>
-        <a href="#membership" class="btn-primary inline-block px-8 py-4 font-bold rounded-xl fade-in stagger-2">View Membership Plans</a>
-    </section>
-
-    <!-- Why Choose Section -->
-    <section class="py-24 bg-surface" id="why-us">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-12">
-                <span class="text-primary font-black tracking-widest uppercase text-sm">WHY US</span>
-                <h2 class="text-4xl md:text-5xl font-black uppercase italic mt-2 fade-in">Why Choose Bull Gym 19?</h2>
-            </div>
-            <div class="max-w-xl mx-auto overflow-x-auto fade-in stagger-1">
-                <table class="w-full text-left border-collapse">
-                    <thead>
-                        <tr class="border-b-2 border-primary/40">
-                            <th class="py-4 px-6 text-primary tracking-widest text-sm uppercase">Feature</th>
-                            <th class="py-4 px-6 text-primary tracking-widest text-sm uppercase text-center">Bull Gym 19</th>
-                        </tr>
-                    </thead>
-                    <tbody class="divide-y divide-outline-variant/30">
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Monthly from RM60</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">No Contract</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Beginner Friendly</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Personal Training</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Student Discount</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Female Membership</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                        <tr class="hover:bg-surface-container transition-colors"><td class="py-4 px-6 font-semibold">Self-Service Access</td><td class="py-4 px-6 text-center text-2xl">✅</td></tr>
-                    </tbody>
-                </table>
-            </div>
+        <nav aria-label="Mobile">
+            <a href="#home" data-close>Home <span class="icon">arrow_forward</span></a>
+            <a href="#programs" data-close>Programs <span class="icon">arrow_forward</span></a>
+            <a href="#membership" data-close>Membership <span class="icon">arrow_forward</span></a>
+            <a href="#trial" data-close>RM5 Trial <span class="icon">arrow_forward</span></a>
+            <a href="#hours" data-close>Hours &amp; FAQ <span class="icon">arrow_forward</span></a>
+            <a href="#contact" data-close>Contact <span class="icon">arrow_forward</span></a>
+        </nav>
+        <div class="drawer-foot">
+            <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block"><span class="icon">chat</span> WhatsApp us</a>
+            <a href="tel:+60127989032" class="btn btn-ghost btn-block"><span class="icon">call</span> 012-798 9032</a>
         </div>
-    </section>
+    </div>
 
-    <section class="py-32" id="programs">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
-                <div class="slide-in-left">
-                    <span class="text-primary font-black tracking-widest uppercase">OUR PROGRAMS</span>
-                    <h2 class="text-5xl md:text-7xl font-black uppercase italic">CHOOSE YOUR PATH</h2>
-                </div>
-                <p class="max-w-md text-on-surface-variant text-right slide-in-right">Beginner or experienced, we have programs designed to help you reach your fitness goals.</p>
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="hero-media" aria-hidden="true">
+                <img id="heroImg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-BUZXelmjSxae4qRYueEQgkAeXqtSNzcZ1q7TCGcgydjRLVs77E5hkJUPHooZcK_hbfVNWZdc7WmKL5fQlFDVYGfvxKzgjpXw2-I6p_uNITehbQ1IGsKRmqefbbXkUNDdXmLCIfSSYDvrKy2a3o5FvLp0eLLrN4P0q7kf6PhTqIZHRFwtRWnd1cocY2WlUBSmw7HzY72F44af13wiSWKhO1JqRly97soqUbsiweA2Mmm2FqNTBLaZ5MVPpN5olKXVVe-NIfRSASs" alt="" fetchpriority="high" onerror="this.remove()" />
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="group relative bg-surface-container-high min-h-[400px] md:h-[500px] overflow-hidden rounded-xl hover-lift scale-in stagger-1">
-                    <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-60" src="images/strength-training.jpeg" loading="lazy" alt="Strength training at Bull Gym" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
-                    <div class="absolute bottom-0 p-8 w-full">
-                        <h3 class="text-3xl font-black uppercase italic mb-2">STRENGTH TRAINING</h3>
-                        <p class="text-on-surface-variant mb-6">Build muscle, increase strength, and improve your overall fitness.</p>
-                        <div class="intensity-meter h-2 w-full mb-4 rounded-full"></div>
-                        <div class="flex justify-between items-center">
-                            <span class="text-[10px] font-black tracking-widest text-primary uppercase">INTENSITY: HIGH</span>
-                            <span class="material-symbols-outlined text-primary">arrow_forward</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="group relative bg-surface-container-high min-h-[400px] md:h-[500px] overflow-hidden rounded-xl hover-lift scale-in stagger-2">
-                    <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-60" src="images/weight-loss.jpeg" loading="lazy" alt="Weight loss program at Bull Gym" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
-                    <div class="absolute bottom-0 p-8 w-full">
-                        <h3 class="text-3xl font-black uppercase italic mb-2">WEIGHT LOSS</h3>
-                        <p class="text-on-surface-variant mb-6">Lose fat effectively with guided workouts and simple nutrition advice.</p>
-                        <div class="intensity-meter h-2 w-full mb-4 rounded-full"></div>
-                        <div class="flex justify-between items-center">
-                            <span class="text-[10px] font-black tracking-widest text-primary uppercase">INTENSITY: EXTREME</span>
-                            <span class="material-symbols-outlined text-primary">arrow_forward</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="group relative bg-surface-container-high min-h-[400px] md:h-[500px] overflow-hidden rounded-xl hover-lift scale-in stagger-3">
-                    <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-60" src="images/personal-training.jpeg" loading="lazy" alt="Personal training at Bull Gym" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
-                    <div class="absolute bottom-0 p-8 w-full">
-                        <h3 class="text-3xl font-black uppercase italic mb-2">PERSONAL TRAINING</h3>
-                        <p class="text-on-surface-variant mb-6">One-on-one coaching tailored to your fitness goals and level.</p>
-                        <div class="intensity-meter h-2 w-full mb-4 rounded-full"></div>
-                        <div class="flex justify-between items-center">
-                            <span class="text-[10px] font-black tracking-widest text-primary uppercase">INTENSITY: CUSTOM</span>
-                            <span class="material-symbols-outlined text-primary">arrow_forward</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Video Section - Gym Tour -->
-    <section class="py-24 text-center bg-black">
-        <h2 class="text-4xl md:text-5xl font-bold mb-2 fade-in">See The Gym In Action</h2>
-        <p class="text-primary font-bold tracking-widest uppercase text-sm mb-3 fade-in stagger-1">&#9654; Watch 30 sec gym tour</p>
-        <p class="text-gray-400 mb-10 fade-in stagger-1">Real people. Real workouts. Real results.</p>
-        <div class="max-w-4xl mx-auto px-6">
-            <div class="relative bg-surface-container-high rounded-xl overflow-hidden shadow-lg scale-in stagger-2">
-                <div id="videoOverlay" class="video-overlay-btn" onclick="startGymVideo()">
-                    <div class="video-play-circle">
-                        <span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings:'FILL' 1">play_arrow</span>
-                    </div>
-                    <p class="mt-4 text-white font-bold tracking-wide text-sm">WATCH GYM TOUR</p>
-                </div>
-                <video id="gymVideo" class="w-full h-auto" controls muted loop playsinline preload="none" poster="logo.jpeg" onerror="this.style.display='none'; document.getElementById('videoFallback').style.display='flex';">
-                    <source src="videos/gym_video.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-                <div id="videoFallback" style="display: none;" class="flex items-center justify-center bg-surface-container-high text-center p-16 min-h-[400px]">
-                    <div>
-                        <span class="material-symbols-outlined text-6xl text-primary mb-4 block">videocam_off</span>
-                        <p class="text-2xl font-bold text-on-surface mb-2">Gym Tour Video Coming Soon</p>
-                        <p class="text-gray-400">We're preparing an amazing video tour of our facilities!</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-32 bg-surface" id="membership">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-12 fade-in">
-                <h2 class="text-6xl md:text-8xl font-black uppercase italic text-outline-variant/20 mb-[-1.5rem]">PRICING</h2>
-                <h2 class="text-4xl md:text-6xl font-black uppercase italic relative z-10">MEMBERSHIP PLANS</h2>
-            </div>
-
-            <!-- Registration Fee Callout -->
-            <div class="max-w-2xl mx-auto mb-12 bg-primary-container/10 border-2 border-primary rounded-xl p-6 text-center fade-in">
-                <p class="text-sm text-primary uppercase tracking-widest mb-2">One-Time Fee</p>
-                <p class="text-3xl font-black">REGISTRATION: <span class="text-primary">RM30</span></p>
-                <p class="text-xs text-gray-400 mt-2">(First-time sign-up only)</p>
-            </div>
-
-            <!-- Monthly & Package Pricing -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-                <div class="pricing-card bg-surface-container-low p-6 border-t-4 border-transparent rounded-xl scale-in stagger-1">
-                    <p class="text-on-surface-variant tracking-widest mb-3 text-xs">GENERAL</p>
-                    <h3 class="text-3xl font-black uppercase italic mb-6">MEN</h3>
-                    <div class="space-y-4 mb-8">
-                        <div>
-                            <p class="text-xs text-gray-400 mb-1">1 MONTH</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-5xl font-black">80</span>
-                            </div>
-                        </div>
-                        <div class="border-t border-white/10 pt-4">
-                            <p class="text-xs text-gray-400 mb-1">3 MONTHS</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-4xl font-black">230</span>
-                            </div>
-                        </div>
-                    </div>
-                    <ul class="space-y-3 mb-8 text-xs uppercase font-bold">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Full Access</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Locker Access</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> No Contract</li>
-                    </ul>
-                    <a href="#contact" class="pricing-btn block w-full py-3 border-2 border-gray-400 font-black rounded-xl text-center text-sm">JOIN NOW</a>
-                </div>
-
-                <div class="pricing-card bg-surface-container-low p-6 border-t-4 border-primary brutalist-shadow relative rounded-xl scale-in stagger-2">
-                    <div class="absolute top-0 right-0 bg-primary text-white px-3 py-1 text-xs font-bold rounded-bl-xl">MOST POPULAR</div>
-                    <p class="text-primary tracking-widest mb-3 text-xs">EXCLUSIVE</p>
-                    <h3 class="text-3xl font-black uppercase italic mb-6">WOMEN</h3>
-                    <div class="space-y-4 mb-8">
-                        <div>
-                            <p class="text-xs text-gray-400 mb-1">1 MONTH</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-5xl font-black">70</span>
-                            </div>
-                        </div>
-                        <div class="border-t border-white/10 pt-4">
-                            <p class="text-xs text-gray-400 mb-1">3 MONTHS</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-4xl font-black">200</span>
-                            </div>
-                        </div>
-                    </div>
-                    <ul class="space-y-3 mb-8 text-xs uppercase font-bold">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Ladies Section</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Full Access</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Locker Access</li>
-                    </ul>
-                    <a href="#contact" class="pricing-btn block w-full py-3 border-2 border-gray-400 font-black rounded-xl text-center text-sm">JOIN NOW</a>
-                </div>
-
-                <div class="pricing-card bg-surface-container-low p-6 border-t-4 border-transparent rounded-xl scale-in stagger-3">
-                    <p class="text-on-surface-variant tracking-widest mb-3 text-xs">YOUTH</p>
-                    <h3 class="text-3xl font-black uppercase italic mb-6">STUDENTS</h3>
-                    <div class="space-y-4 mb-8">
-                        <div>
-                            <p class="text-xs text-gray-400 mb-1">1 MONTH</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-5xl font-black">60</span>
-                            </div>
-                        </div>
-                        <div class="border-t border-white/10 pt-4">
-                            <p class="text-xs text-gray-400 mb-1">3 MONTHS</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-4xl font-black">170</span>
-                            </div>
-                        </div>
-                    </div>
-                    <ul class="space-y-3 mb-8 text-xs uppercase font-bold">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Valid ID Required</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Full Access</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Locker Access</li>
-                    </ul>
-                    <a href="#contact" class="pricing-btn block w-full py-3 border-2 border-gray-400 font-black rounded-xl text-center text-sm">JOIN NOW</a>
-                </div>
-
-                <div class="pricing-card bg-surface-container-low p-6 border-t-4 border-transparent rounded-xl scale-in stagger-4">
-                    <p class="text-on-surface-variant tracking-widest mb-3 text-xs">WISDOM</p>
-                    <h3 class="text-3xl font-black uppercase italic mb-6">SENIORS</h3>
-                    <div class="space-y-4 mb-8">
-                        <div>
-                            <p class="text-xs text-gray-400 mb-1">1 MONTH</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-5xl font-black">60</span>
-                            </div>
-                        </div>
-                        <div class="border-t border-white/10 pt-4">
-                            <p class="text-xs text-gray-400 mb-1">3 MONTHS</p>
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-sm font-bold">RM</span>
-                                <span class="text-4xl font-black">170</span>
-                            </div>
-                        </div>
-                    </div>
-                    <ul class="space-y-3 mb-8 text-xs uppercase font-bold">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Age 55+</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Full Access</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Coaching Aid</li>
-                    </ul>
-                    <a href="#contact" class="pricing-btn block w-full py-3 border-2 border-gray-400 font-black rounded-xl text-center text-sm">JOIN NOW</a>
-                </div>
-            </div>
-
-            <!-- Daily Walk-In Rates -->
-            <div class="max-w-3xl mx-auto mb-12 fade-in">
-                <h3 class="text-3xl font-black uppercase italic text-center mb-8">DAILY WALK-IN RATES</h3>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <div class="card-hover bg-surface-container-low p-6 rounded-xl text-center">
-                        <p class="text-xs text-gray-400 mb-2">MEN</p>
-                        <p class="text-4xl font-black text-primary">RM8</p>
-                    </div>
-                    <div class="card-hover bg-surface-container-low p-6 rounded-xl text-center">
-                        <p class="text-xs text-gray-400 mb-2">WOMEN</p>
-                        <p class="text-4xl font-black text-primary">RM7</p>
-                    </div>
-                    <div class="card-hover bg-surface-container-low p-6 rounded-xl text-center">
-                        <p class="text-xs text-gray-400 mb-2">STUDENTS</p>
-                        <p class="text-4xl font-black text-primary">RM7</p>
-                    </div>
-                    <div class="card-hover bg-surface-container-low p-6 rounded-xl text-center">
-                        <p class="text-xs text-gray-400 mb-2">SENIORS</p>
-                        <p class="text-4xl font-black text-primary">RM5</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Promo Callout -->
-            <div class="max-w-2xl mx-auto text-center bg-gradient-to-r from-primary-container/20 to-tertiary-container/20 border-2 border-primary/30 rounded-xl p-8 fade-in">
-                <span class="material-symbols-outlined text-5xl text-primary mb-4">campaign</span>
-                <h3 class="text-2xl font-black uppercase mb-4">LOOKING FOR SPECIAL PROMOS?</h3>
-                <p class="text-gray-300 mb-6">Check out our latest promotions and limited-time offers!</p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="https://www.instagram.com/bullgym19/" target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-3 px-6 rounded-xl inline-flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined">photo_camera</span>
-                        VIEW INSTAGRAM
-                    </a>
-                    <a href="https://wa.me/60127989035" target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-3 px-6 rounded-xl inline-flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined">chat</span>
-                        WHATSAPP US
-                    </a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Trial Day Section -->
-    <section class="py-20 bg-gradient-to-r from-primary-container/20 to-tertiary-container/20 border-y-2 border-primary/30" id="trial">
-        <div class="container mx-auto px-6 text-center">
-            <span class="text-primary font-black tracking-widest uppercase text-sm">LIMITED OFFER</span>
-            <h2 class="text-4xl md:text-5xl font-black uppercase mt-2 mb-3 fade-in">Try Before You Commit</h2>
-            <p class="text-gray-300 text-lg mb-2 fade-in stagger-1">Walk in for a <span class="text-primary font-black">Trial Day &mdash; RM5 only.</span> No registration needed.</p>
-            <p class="text-gray-400 mb-8 fade-in stagger-2">Experience the gym, meet the trainers, and see if Bull Gym 19 is right for you.</p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in stagger-3">
-                <a href="https://wa.me/60127989035?text=Hi%2C%20I%20want%20to%20book%20a%20Trial%20Day%20at%20Bull%20Gym%2019." target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-4 px-8 rounded-xl inline-flex items-center justify-center gap-2 btn-ripple">
-                    <span class="material-symbols-outlined">fitness_center</span> Book Trial Day &mdash; RM5
-                </a>
-                <a href="https://wa.me/60127989035?text=Hi%2C%20I%20want%20to%20learn%20more%20about%20Bull%20Gym%2019%20membership." target="_blank" rel="noopener noreferrer" class="btn-secondary font-bold py-4 px-8 rounded-xl inline-flex items-center justify-center gap-2 btn-ripple">
-                    <span class="material-symbols-outlined">chat</span> Ask on WhatsApp
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Reviews Section -->
-    <section class="py-24 bg-surface-container-low" id="reviews">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-12">
-                <span class="text-primary font-black tracking-widest uppercase text-sm">MEMBER REVIEWS</span>
-                <h2 class="text-4xl md:text-5xl font-black uppercase italic mt-2 mb-4 fade-in">What Our Members Say</h2>
-                <div class="flex items-center justify-center gap-3 fade-in stagger-1">
-                    <span class="text-yellow-400 text-2xl tracking-widest">★★★★★</span>
-                    <span class="text-2xl font-black">4.8 / 5</span>
-                    <span class="text-gray-400 text-sm">Based on 120+ Google Reviews</span>
-                </div>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-                <div class="bg-surface-container-high rounded-xl p-6 fade-in stagger-1 tilt-card">
-                    <div class="text-yellow-400 text-xl mb-3 tracking-widest">★★★★★</div>
-                    <p class="text-gray-300 mb-4 italic">"Friendly environment and affordable membership. Best gym in KL for beginners!"</p>
-                    <p class="font-bold text-primary">— Ahmad</p>
-                </div>
-                <div class="bg-surface-container-high rounded-xl p-6 fade-in stagger-2 tilt-card">
-                    <div class="text-yellow-400 text-xl mb-3 tracking-widest">★★★★★</div>
-                    <p class="text-gray-300 mb-4 italic">"Clean gym with good equipment. The trainers are helpful and the price is very reasonable."</p>
-                    <p class="font-bold text-primary">— Siti</p>
-                </div>
-                <div class="bg-surface-container-high rounded-xl p-6 fade-in stagger-3 tilt-card">
-                    <div class="text-yellow-400 text-xl mb-3 tracking-widest">★★★★★</div>
-                    <p class="text-gray-300 mb-4 italic">"Great atmosphere, no judging. Perfect for anyone who wants to start their fitness journey."</p>
-                    <p class="font-bold text-primary">— Raj</p>
-                </div>
-            </div>
-            <div class="text-center mt-10 fade-in">
-                <a href="https://www.google.com/search?q=Bull+Gym+19+Kuala+Lumpur+reviews" target="_blank" rel="noopener noreferrer" class="btn-secondary font-bold py-3 px-8 rounded-xl inline-flex items-center gap-2">
-                    <span class="material-symbols-outlined text-base">open_in_new</span> Read All Reviews on Google
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Operating Hours Section -->
-
-    <section class="py-20 bg-surface" id="hours">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-12">
-                <span class="text-primary font-black tracking-widest uppercase text-sm">HOURS</span>
-                <h2 class="text-4xl md:text-5xl font-black uppercase italic mt-2 fade-in">
-                    Operating Hours
-                </h2>
-                <p class="text-gray-400 mt-3 fade-in stagger-1">
-                    Flexible gym access for members and non-members.
+            <div class="container">
+                <div class="status reveal" id="crowdBadge" role="status"><span class="dot"></span><span class="txt">Checking hours…</span></div>
+                <h1 class="reveal">Bull Gym 19 · Kuala Lumpur</h1>
+                <p class="display hero-title reveal d1" aria-label="No excuses. Just iron.">
+                    <span>No excuses.</span>
+                    <span><span class="outline-text">Just</span> <span class="accent">iron.</span></span>
                 </p>
+                <p class="hero-sub reveal d2">Affordable gym membership from <strong>RM60/month</strong>. Strength training, weight loss and personal coaching. No contract.</p>
+                <div class="hero-actions reveal d3">
+                    <a class="btn btn-primary" href="#membership">Start training <span class="icon">arrow_forward</span></a>
+                    <a class="btn btn-ghost" href="#trial"><span class="icon">bolt</span> Try a day for RM5</a>
+                </div>
+
+                <div class="stats reveal d4">
+                    <div class="stat"><strong>RM60<small>/mo</small></strong><span>Memberships from</span></div>
+                    <div class="stat"><strong>RM5</strong><span>Trial day</span></div>
+                    <div class="stat"><strong>6AM–12AM</strong><span>Mon–Sat, members</span></div>
+                    <div class="stat"><strong>4.8<small>★</small></strong><span>120+ Google reviews</span></div>
+                </div>
             </div>
+        </section>
 
-            <div class="max-w-2xl mx-auto bg-surface-container-high rounded-xl overflow-hidden fade-in stagger-2">
-
-                <div class="bg-primary-container/20 border-b border-primary/20 px-6 py-4 grid grid-cols-3 gap-2">
-                    <span class="font-black uppercase tracking-widest text-xs text-primary">Day</span>
-                    <span class="font-black uppercase tracking-widest text-xs text-primary text-center">Members</span>
-                    <span class="font-black uppercase tracking-widest text-xs text-primary text-center">Non-Members</span>
-                </div>
-
-                <div class="divide-y divide-outline-variant/20">
-
-                    <div class="px-6 py-5 grid grid-cols-3 gap-2 items-center">
-                        <span class="font-semibold">Mon – Sat</span>
-                        <span class="text-primary font-bold text-center text-sm">6 AM – 12 AM</span>
-                        <span class="text-white font-bold text-center text-sm">9 AM – 12 AM</span>
-                    </div>
-
-                    <div class="px-6 py-5 grid grid-cols-3 gap-2 items-center">
-                        <span class="font-semibold">Sunday</span>
-                        <span class="text-primary font-bold text-center text-sm">6 AM – 10 PM</span>
-                        <span class="text-white font-bold text-center text-sm">12 PM – 10 PM</span>
-                    </div>
-
-                    <div class="px-6 py-4 text-center bg-yellow-400/5">
-                        <span class="text-yellow-400 font-bold text-sm">
-                            Public Holidays: Hours may vary
-                        </span>
-                    </div>
-
-                </div>
-
-                <div class="px-6 py-4 text-center border-t border-primary/20">
-                    <p class="text-xs text-gray-400">
-                        Members enjoy extended access outside regular walk-in hours.
-                    </p>
-                </div>
-
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Strength training</span><span>Weight loss</span><span>Personal coaching</span><span>No contract</span><span>Ladies section</span><span>Student rates</span>
+                <span>Strength training</span><span>Weight loss</span><span>Personal coaching</span><span>No contract</span><span>Ladies section</span><span>Student rates</span>
             </div>
         </div>
-    </section>
 
-
-    <!-- FAQ Section -->
-    <section class="py-24 bg-surface-container-low" id="faq">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-12">
-                <span class="text-primary font-black tracking-widest uppercase text-sm">FAQ</span>
-                <h2 class="text-4xl md:text-5xl font-black uppercase italic mt-2 fade-in">Frequently Asked Questions</h2>
-            </div>
-            <div class="max-w-2xl mx-auto space-y-4 fade-in stagger-1">
-                <details class="bg-surface-container-high rounded-xl group">
-                    <summary class="cursor-pointer px-6 py-5 font-bold text-lg flex justify-between items-center list-none">
-                        Do I need a contract to join?
-                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
-                    </summary>
-                    <p class="px-6 pb-5 text-gray-400">No contract required. Pay monthly and cancel anytime — no lock-in periods.</p>
-                </details>
-                <details class="bg-surface-container-high rounded-xl group">
-                    <summary class="cursor-pointer px-6 py-5 font-bold text-lg flex justify-between items-center list-none">
-                        Can beginners join Bull Gym 19?
-                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
-                    </summary>
-                    <p class="px-6 pb-5 text-gray-400">Absolutely. We welcome all fitness levels — our trainers are happy to guide beginners.</p>
-                </details>
-                <details class="bg-surface-container-high rounded-xl group">
-                    <summary class="cursor-pointer px-6 py-5 font-bold text-lg flex justify-between items-center list-none">
-                        Is there a ladies membership?
-                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
-                    </summary>
-                    <p class="px-6 pb-5 text-gray-400">Yes. We offer dedicated female membership plans at affordable rates.</p>
-                </details>
-                <details class="bg-surface-container-high rounded-xl group">
-                    <summary class="cursor-pointer px-6 py-5 font-bold text-lg flex justify-between items-center list-none">
-                        Do you provide personal training?
-                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
-                    </summary>
-                    <p class="px-6 pb-5 text-gray-400">Yes. Our personal training sessions are available for all members and can be customised to your goals.</p>
-                </details>
-                <details class="bg-surface-container-high rounded-xl group">
-                    <summary class="cursor-pointer px-6 py-5 font-bold text-lg flex justify-between items-center list-none">
-                        Is parking available?
-                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
-                    </summary>
-                    <p class="px-6 pb-5 text-gray-400">Yes, parking is available near the gym at Taman Teratai Mewah.</p>
-                </details>
-                <details class="bg-surface-container-high rounded-xl group">
-                    <summary class="cursor-pointer px-6 py-5 font-bold text-lg flex justify-between items-center list-none">
-                        How much is the monthly membership?
-                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
-                    </summary>
-                    <p class="px-6 pb-5 text-gray-400">Membership starts from RM60/month. Student and senior discounts are also available.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-32" id="contact">
-        <div class="container mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
-                <div class="slide-in-left">
-                    <h2 class="text-6xl font-black uppercase italic mb-6">FIND <span class="text-primary-container">US</span></h2>
-                    <div class="flex items-center gap-3 mb-10">
-                        <span class="text-yellow-400 text-xl tracking-widest">★★★★★</span>
-                        <span class="font-black text-xl">4.8 / 5</span>
-                        <span class="text-gray-400 text-sm">120+ Google Reviews</span>
+        <!-- ================= ABOUT / WHY ================= -->
+        <section class="section" id="why-us">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="reveal">
+                        <span class="eyebrow">More than just a gym</span>
+                        <h2 class="about-quote">No fluff. No gimmicks. <span class="accent">Just results.</span></h2>
                     </div>
-                    <div class="space-y-8 mb-12">
+                    <div class="about-copy reveal d1">
+                        <p>At 19 Bull Gym, we believe fitness is not just about looking good. It's about feeling confident, strong and healthy every day.</p>
+                        <p>We built this gym to help everyday people transform through real equipment and real coaching. Beginner or experienced, you'll feel at home here.</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <div class="feature reveal"><span class="ico icon">savings</span><b>Monthly from RM60</b></div>
+                    <div class="feature reveal d1"><span class="ico icon">handshake</span><b>No contract</b></div>
+                    <div class="feature reveal d2"><span class="ico icon">self_improvement</span><b>Beginner friendly</b></div>
+                    <div class="feature reveal d3"><span class="ico icon">person</span><b>Personal training</b></div>
+                    <div class="feature reveal"><span class="ico icon">school</span><b>Student discount</b></div>
+                    <div class="feature reveal d1"><span class="ico icon">female</span><b>Female membership</b></div>
+                    <div class="feature reveal d2"><span class="ico icon">schedule</span><b>Self-service access</b></div>
+                    <div class="feature reveal d3"><span class="ico icon">local_parking</span><b>Parking nearby</b></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROGRAMS ================= -->
+        <section class="section" id="programs" style="padding-top:0">
+            <div class="container">
+                <div class="head-row section-head">
+                    <div class="reveal">
+                        <span class="eyebrow">Our programs</span>
+                        <h2 class="display h2">Choose your <span class="accent">path</span></h2>
+                    </div>
+                    <p class="lead reveal d1">Beginner or experienced, we have programs built to get you to your goal.</p>
+                </div>
+
+                <div class="programs">
+                    <article class="program reveal">
+                        <img src="images/strength-training.jpeg" alt="Strength training at Bull Gym" loading="lazy" onerror="this.remove()" />
+                        <span class="num">01</span>
+                        <span class="chip tag"><span class="icon">fitness_center</span>Strength</span>
+                        <h3>Strength training</h3>
+                        <p>Build muscle, increase strength and improve your overall fitness.</p>
+                        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                        <div class="meter-label"><span>Intensity</span><b>High</b></div>
+                    </article>
+                    <article class="program reveal d1">
+                        <img src="images/weight-loss.jpeg" alt="Weight loss program at Bull Gym" loading="lazy" onerror="this.remove()" />
+                        <span class="num">02</span>
+                        <span class="chip tag"><span class="icon">bolt</span>Fat loss</span>
+                        <h3>Weight loss</h3>
+                        <p>Lose fat effectively with guided workouts and simple nutrition advice.</p>
+                        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                        <div class="meter-label"><span>Intensity</span><b>Extreme</b></div>
+                    </article>
+                    <article class="program reveal d2">
+                        <img src="images/personal-training.jpeg" alt="Personal training at Bull Gym" loading="lazy" onerror="this.remove()" />
+                        <span class="num">03</span>
+                        <span class="chip tag"><span class="icon">person</span>1-on-1</span>
+                        <h3>Personal training</h3>
+                        <p>One-on-one coaching tailored to your fitness goals and level.</p>
+                        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+                        <div class="meter-label"><span>Intensity</span><b>Custom</b></div>
+                    </article>
+                </div>
+                <p class="swipe-hint"><span class="icon">arrow_forward</span> Swipe to see all programs</p>
+            </div>
+        </section>
+
+        <!-- ================= VIDEO ================= -->
+        <section class="section" id="tour" style="padding-top:0">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow reveal">30-second gym tour</span>
+                    <h2 class="display h2 reveal d1">See the gym <span class="accent">in action</span></h2>
+                    <p class="lead reveal d2">Real people. Real workouts. Real results.</p>
+                </div>
+                <div class="video-wrap reveal d2">
+                    <button class="video-overlay" id="videoOverlay" type="button" aria-label="Play gym tour video">
+                        <span class="play"><span class="icon fill">play_arrow</span></span>
+                        Watch gym tour
+                    </button>
+                    <video id="gymVideo" muted loop playsinline preload="none" poster="logo.jpeg">
+                        <source src="videos/gym_video.mp4" type="video/mp4" />
+                    </video>
+                    <div class="video-fallback" id="videoFallback">
                         <div>
-                            <p class="text-primary tracking-widest mb-2 text-xs">LOCATION</p>
-                            <p class="text-2xl font-bold uppercase">23-2, Jalan 1/23f,<br />Taman Teratai Mewah,<br />53000 Kuala Lumpur</p>
-                        </div>
-                        <div class="grid grid-cols-1 gap-6">
-                            <div>
-                                <p class="text-sm text-gray-400">PHONE</p>
-                                <p class="text-xl font-bold">012-798 9035</p>
-                            </div>
-                            <div>
-                                <p class="text-sm text-gray-400 mb-2">WHATSAPP CONTACTS</p>
-                                <div class="space-y-2">
-                                    <p class="text-lg font-bold">012-798 9035</p>
-                                    <p class="text-lg font-bold">012-798 9035</p>
-                                </div>
-                            </div>
+                            <span class="icon">videocam_off</span>
+                            <p style="font-weight:700;font-size:1.2rem;margin:.25rem 0">Gym tour video coming soon</p>
+                            <p style="color:var(--muted);margin:0">Follow us on Instagram for a look inside.</p>
                         </div>
                     </div>
-                    <div class="flex flex-col gap-3">
-                        <a href="https://wa.me/60127989035?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20General%20Membership." target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-4 flex items-center justify-center gap-2 rounded-xl btn-ripple">
-                            <span class="material-symbols-outlined">chat</span> Join — General Membership
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MEMBERSHIP ================= -->
+        <section class="section pricing-section" id="membership">
+            <div class="container" style="position:relative">
+                <div class="section-head center">
+                    <span class="eyebrow reveal">Membership plans</span>
+                    <h2 class="display h2 reveal d1">Pick your <span class="accent">plan</span></h2>
+                    <p class="lead reveal d2">Simple pricing. No contract. Cancel anytime.</p>
+                    <div class="toggle reveal d3" id="periodToggle" data-period="1" role="group" aria-label="Billing period">
+                        <span class="pill" aria-hidden="true"></span>
+                        <button type="button" data-period="1" aria-pressed="true">1 month</button>
+                        <button type="button" data-period="3" aria-pressed="false">3 months <span class="save">Save</span></button>
+                    </div>
+                </div>
+
+                <div class="plans">
+                    <article class="plan reveal" data-m1="80" data-m3="230">
+                        <span class="plan-kicker">General</span>
+                        <h3>Men</h3>
+                        <div class="price"><span class="cur">RM</span><span class="amt">80</span><span class="per">/ 1 month</span></div>
+                        <p class="price-note">&nbsp;</p>
+                        <ul>
+                            <li><span class="icon">check</span>Full access</li>
+                            <li><span class="icon">check</span>Locker access</li>
+                            <li><span class="icon">check</span>No contract</li>
+                        </ul>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Men%20Membership." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-block">Join now</a>
+                    </article>
+
+                    <article class="plan featured reveal d1" data-m1="70" data-m3="200">
+                        <span class="badge">Most popular</span>
+                        <span class="plan-kicker" style="color:var(--red-bright)">Exclusive</span>
+                        <h3>Women</h3>
+                        <div class="price"><span class="cur">RM</span><span class="amt">70</span><span class="per">/ 1 month</span></div>
+                        <p class="price-note">&nbsp;</p>
+                        <ul>
+                            <li><span class="icon">check</span>Ladies section</li>
+                            <li><span class="icon">check</span>Full access</li>
+                            <li><span class="icon">check</span>Locker access</li>
+                        </ul>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Female%20Membership." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Join now</a>
+                    </article>
+
+                    <article class="plan reveal d2" data-m1="60" data-m3="170">
+                        <span class="plan-kicker">Youth</span>
+                        <h3>Students</h3>
+                        <div class="price"><span class="cur">RM</span><span class="amt">60</span><span class="per">/ 1 month</span></div>
+                        <p class="price-note">&nbsp;</p>
+                        <ul>
+                            <li><span class="icon">check</span>Valid ID required</li>
+                            <li><span class="icon">check</span>Full access</li>
+                            <li><span class="icon">check</span>Locker access</li>
+                        </ul>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Student%20Discount." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-block">Join now</a>
+                    </article>
+
+                    <article class="plan reveal d3" data-m1="60" data-m3="170">
+                        <span class="plan-kicker">Wisdom</span>
+                        <h3>Seniors</h3>
+                        <div class="price"><span class="cur">RM</span><span class="amt">60</span><span class="per">/ 1 month</span></div>
+                        <p class="price-note">&nbsp;</p>
+                        <ul>
+                            <li><span class="icon">check</span>Age 55+</li>
+                            <li><span class="icon">check</span>Full access</li>
+                            <li><span class="icon">check</span>Coaching aid</li>
+                        </ul>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Senior%20Membership." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-block">Join now</a>
+                    </article>
+                </div>
+
+                <div class="extras">
+                    <div class="extra-card reg reveal">
+                        <h4>One-time registration</h4>
+                        <strong>RM30</strong>
+                        <p>First-time sign-up only.</p>
+                    </div>
+                    <div class="extra-card reveal d1">
+                        <h4>Daily walk-in rates</h4>
+                        <div class="walkin">
+                            <div><span>MEN</span><b>RM8</b></div>
+                            <div><span>WOMEN</span><b>RM7</b></div>
+                            <div><span>STUDENTS</span><b>RM7</b></div>
+                            <div><span>SENIORS</span><b>RM5</b></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="promo-line reveal">
+                    <p><span class="icon">campaign</span> Looking for special promos? Check our latest offers.</p>
+                    <div>
+                        <a href="https://www.instagram.com/bullgym19/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><span class="icon">photo_camera</span> Instagram</a>
+                        <a href="https://wa.me/60127989735" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><span class="icon">chat</span> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TRIAL ================= -->
+        <section class="section" id="trial">
+            <div class="container">
+                <div class="trial reveal">
+                    <div>
+                        <span class="eyebrow">Limited offer</span>
+                        <h2 class="display h2">Try before<br />you commit</h2>
+                        <p>Walk in for a <strong>trial day for only RM5</strong>. No registration needed. Experience the gym, meet the trainers and see if Bull Gym 19 is right for you.</p>
+                    </div>
+                    <div class="trial-actions">
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20book%20a%20Trial%20Day%20at%20Bull%20Gym%2019." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block"><span class="icon">fitness_center</span> Book trial day · RM5</a>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20learn%20more%20about%20Bull%20Gym%2019%20membership." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-block"><span class="icon">chat</span> Ask on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= REVIEWS ================= -->
+        <section class="section" id="reviews" style="padding-top:0">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow reveal">Member reviews</span>
+                    <h2 class="display h2 reveal d1">What members <span class="accent">say</span></h2>
+                    <div class="rating reveal d2">
+                        <span class="stars" aria-hidden="true"><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span></span>
+                        <b>4.8 / 5</b>
+                        <span>Based on 120+ Google reviews</span>
+                    </div>
+                </div>
+                <div class="reviews">
+                    <figure class="review reveal" style="margin:0">
+                        <span class="stars" aria-label="5 stars"><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span></span>
+                        <p>"Friendly environment and affordable membership. Best gym in KL for beginners!"</p>
+                        <footer><span class="avatar">A</span><div><b>Ahmad</b><small>Google review</small></div></footer>
+                    </figure>
+                    <figure class="review reveal d1" style="margin:0">
+                        <span class="stars" aria-label="5 stars"><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span></span>
+                        <p>"Clean gym with good equipment. The trainers are helpful and the price is very reasonable."</p>
+                        <footer><span class="avatar">S</span><div><b>Siti</b><small>Google review</small></div></footer>
+                    </figure>
+                    <figure class="review reveal d2" style="margin:0">
+                        <span class="stars" aria-label="5 stars"><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span></span>
+                        <p>"Great atmosphere, no judging. Perfect for anyone who wants to start their fitness journey."</p>
+                        <footer><span class="avatar">R</span><div><b>Raj</b><small>Google review</small></div></footer>
+                    </figure>
+                </div>
+                <div style="text-align:center;margin-top:2rem" class="reveal">
+                    <a href="https://www.google.com/search?q=Bull+Gym+19+Kuala+Lumpur+reviews" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><span class="icon">open_in_new</span> Read all reviews on Google</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= HOURS + FAQ ================= -->
+        <section class="section" id="hours" style="background:var(--bg-2);border-top:1px solid var(--line)">
+            <div class="container info-grid">
+                <div>
+                    <div class="section-head">
+                        <span class="eyebrow reveal">Operating hours</span>
+                        <h2 class="display h2 reveal d1">When to <span class="accent">train</span></h2>
+                        <p class="lead reveal d2">Flexible access for members and non-members.</p>
+                    </div>
+                    <div class="hours reveal d2">
+                        <dl class="hours-row" data-days="1,2,3,4,5,6" style="margin:0">
+                            <div class="hours-day">Mon – Sat <span class="today">Today</span></div>
+                            <div class="hours-cols">
+                                <div class="hours-pair"><dt>Members</dt><dd class="members">6 AM – 12 AM</dd></div>
+                                <div class="hours-pair"><dt>Non-members</dt><dd>9 AM – 12 AM</dd></div>
+                            </div>
+                        </dl>
+                        <dl class="hours-row" data-days="0" style="margin:0">
+                            <div class="hours-day">Sunday <span class="today">Today</span></div>
+                            <div class="hours-cols">
+                                <div class="hours-pair"><dt>Members</dt><dd class="members">6 AM – 10 PM</dd></div>
+                                <div class="hours-pair"><dt>Non-members</dt><dd>12 PM – 10 PM</dd></div>
+                            </div>
+                        </dl>
+                        <div class="hours-note"><span class="icon">schedule</span><span>Public holidays: hours may vary. Members enjoy extended access outside regular walk-in hours.</span></div>
+                    </div>
+                </div>
+
+                <div id="faq">
+                    <div class="section-head">
+                        <span class="eyebrow reveal">FAQ</span>
+                        <h2 class="display h2 reveal d1">Got <span class="accent">questions?</span></h2>
+                    </div>
+                    <div class="faq reveal d2">
+                        <details>
+                            <summary>Do I need a contract to join? <span class="icon">expand_more</span></summary>
+                            <p>No contract required. Pay monthly and cancel anytime — no lock-in periods.</p>
+                        </details>
+                        <details>
+                            <summary>Can beginners join Bull Gym 19? <span class="icon">expand_more</span></summary>
+                            <p>Absolutely. We welcome all fitness levels — our trainers are happy to guide beginners.</p>
+                        </details>
+                        <details>
+                            <summary>Is there a ladies membership? <span class="icon">expand_more</span></summary>
+                            <p>Yes. We offer dedicated female membership plans at affordable rates.</p>
+                        </details>
+                        <details>
+                            <summary>Do you provide personal training? <span class="icon">expand_more</span></summary>
+                            <p>Yes. Our personal training sessions are available for all members and can be customised to your goals.</p>
+                        </details>
+                        <details>
+                            <summary>Is parking available? <span class="icon">expand_more</span></summary>
+                            <p>Yes, parking is available near the gym at Taman Teratai Mewah.</p>
+                        </details>
+                        <details>
+                            <summary>How much is the monthly membership? <span class="icon">expand_more</span></summary>
+                            <p>Men: RM80/month; women: RM70/month; students and seniors: RM60/month. A one-time RM30 registration fee applies.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow reveal">Visit us</span>
+                    <h2 class="display h2 reveal d1">Find <span class="accent">us</span></h2>
+                    <div class="rating reveal d2" style="justify-content:flex-start">
+                        <span class="stars" aria-hidden="true"><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span><span class="icon fill">star</span></span>
+                        <b>4.8 / 5</b><span>120+ Google reviews</span>
+                    </div>
+
+                    <div class="contact-list">
+                        <a class="contact-item reveal" href="https://www.google.com/maps/dir//Bull+Gym,+23-2,+Jalan+1%2F23f,+Taman+Teratai+Mewah,+53000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer">
+                            <span class="ico icon">location_on</span>
+                            <div><small>Location</small><b>23-2, Jalan 1/23f, Taman Teratai Mewah, 53000 Kuala Lumpur</b></div>
+                            <span class="icon go">directions</span>
                         </a>
-                        <a href="https://wa.me/60127989035?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Student%20Discount." target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-4 flex items-center justify-center gap-2 rounded-xl btn-ripple">
-                            <span class="material-symbols-outlined">school</span> Join — Student Discount
+                        <a class="contact-item reveal d1" href="tel:+60127989032">
+                            <span class="ico icon">call</span>
+                            <div><small>Phone</small><b>012-798 9032</b></div>
+                            <span class="icon go">arrow_forward</span>
                         </a>
-                        <a href="https://wa.me/60127989035?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Female%20Membership." target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-4 flex items-center justify-center gap-2 rounded-xl btn-ripple">
-                            <span class="material-symbols-outlined">female</span> Join — Female Membership
+                        <a class="contact-item reveal d2" href="https://wa.me/60127989735" target="_blank" rel="noopener noreferrer">
+                            <span class="ico icon">chat</span>
+                            <div><small>WhatsApp</small><b>012-798 9735</b></div>
+                            <span class="icon go">arrow_forward</span>
                         </a>
-                        <a href="tel:+60127989035" class="btn-primary font-bold py-4 flex items-center justify-center gap-2 rounded-xl">
-                            <span class="material-symbols-outlined">call</span> CALL NOW
+                    </div>
+
+                    <div class="join-grid reveal">
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20General%20Membership." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span class="icon">chat</span> Join — General membership</a>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Student%20Discount." target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><span class="icon">school</span> Student discount</a>
+                        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019.%20I%20am%20interested%20in%3A%20Female%20Membership." target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><span class="icon">female</span> Female membership</a>
+                    </div>
+                </div>
+
+                <div class="map reveal d1">
+                    <iframe title="Map to Bull Gym 19" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.651479829886!2d101.7090763!3d3.2000676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc39df566633b1%3A0x4a93e3becd02333e!2sBull%20Gym!5e0!3m2!1sen!2smy" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir//Bull+Gym,+23-2,+Jalan+1%2F23f,+Taman+Teratai+Mewah,+53000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"><span class="icon">directions</span> Get directions</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="#home" class="brand"><img src="logo.jpeg" alt="" width="38" height="38" loading="lazy" /><span>19 <b>Bull</b> Gym</span></a>
+                    <p>No excuses. Just iron. Affordable strength, fat-loss and personal training in Taman Teratai Mewah, Kuala Lumpur.</p>
+                    <div class="socials">
+                        <a href="https://www.instagram.com/bullgym19/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.4 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@bull.gym19" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 01-5.2 1.7 2.9 2.9 0 013.2-4.5V9.4a6.3 6.3 0 00-5.4 10.7 6.3 6.3 0 0010.8-4.4V8.7a8.2 8.2 0 004.8 1.5V6.8a4.8 4.8 0 01-1-.1z"/></svg>
+                        </a>
+                        <a href="https://wa.me/60127989735" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.5 5.8L0 24l6.4-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.5-1.5-3.3-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2s9.8 4.4 9.8 9.8-4.4 9.8-9.8 9.8z"/></svg>
                         </a>
                     </div>
                 </div>
-                <a href="https://www.google.com/maps/dir//Bull+Gym,+23-2,+Jalan+1%2F23f,+Taman+Teratai+Mewah,+53000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer" class="block min-h-[350px] md:h-[500px] bg-surface-container-high border-8 border-white/5 rounded-xl relative group hover:border-primary transition-all duration-500 overflow-hidden slide-in-right hover-lift">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.651479829886!2d101.7090763!3d3.2000676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc39df566633b1%3A0x4a93e3becd02333e!2sBull%20Gym!5e0!3m2!1sen!2smy" width="100%" height="100%" style="border:0;filter:grayscale(100%);" allowfullscreen loading="lazy" class="group-hover:grayscale-0 transition-all duration-500"></iframe>
-                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                        <div class="bg-primary-container p-4 animate-pulse rounded-full">
-                            <span class="material-symbols-outlined text-4xl text-on-primary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Developer Credit Section - Minimalist -->
-    <section class="py-8 bg-surface-container-low border-t border-primary/20">
-        <div class="max-w-4xl mx-auto px-6">
-            <div class="developer-section">
-                <p class="dev-label">Website by</p>
-                <p class="dev-name">Mahindra Prasad</p>
-                <div class="dev-links">
-                    <a href="https://github.com/mahindra27" target="_blank" rel="noopener noreferrer" class="dev-link" aria-label="GitHub">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/mahindra-prasad-4b32b02ba" target="_blank" rel="noopener noreferrer" class="dev-link" aria-label="LinkedIn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                        </svg>
-                    </a>
+                <div>
+                    <h5>Explore</h5>
+                    <ul>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#membership">Membership</a></li>
+                        <li><a href="#trial">RM5 trial day</a></li>
+                        <li><a href="#hours">Hours</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Contact</h5>
+                    <ul>
+                        <li><a href="tel:+60127989032">012-798 9032</a></li>
+                        <li><a href="https://wa.me/60127989735" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.google.com/maps/dir//Bull+Gym,+23-2,+Jalan+1%2F23f,+Taman+Teratai+Mewah,+53000+Kuala+Lumpur" target="_blank" rel="noopener noreferrer">23-2, Jalan 1/23f, Taman Teratai Mewah, 53000 KL</a></li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <footer class="bg-neutral-950 w-full border-t-4 border-red-600">
-        <div class="flex flex-col md:flex-row justify-between items-center py-6 px-6 md:px-8 gap-4">
-            <div class="flex items-center gap-3">
-                <img alt="19 BULL GYM LOGO" class="h-6" src="logo.jpeg" />
-                <span class="text-lg font-black text-white">19 BULL GYM</span>
+            <div class="footer-bottom">
+                <span><span id="copyrightYear">©</span> 19 Bull Gym KL. All rights reserved.</span>
+                <span class="dev">Website by <b style="color:#fff">Mahindra Prasad</b>
+                    <a href="https://github.com/mahindra27" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6C20.6 21.8 24 17.3 24 12 24 5.4 18.6 0 12 0z"/></svg></a>
+                    <a href="https://www.linkedin.com/in/mahindra-prasad-4b32b02ba" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.7a1.8 1.8 0 110-3.5 1.8 1.8 0 010 3.5zM20 19h-3v-5.6c0-3.4-4-3.1-4 0V19h-3V8h3v1.8c1.4-2.6 7-2.8 7 2.5V19z"/></svg></a>
+                </span>
             </div>
-            <div class="flex flex-wrap justify-center gap-6">
-                <a class="font-bold uppercase tracking-widest text-[10px] text-neutral-500 hover:text-white transition-colors" href="https://www.instagram.com/bullgym19/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
-                <a class="font-bold uppercase tracking-widest text-[10px] text-neutral-500 hover:text-white transition-colors" href="https://www.tiktok.com/@bull.gym19?_r=1&_t=ZS-95boRZsoFAy" target="_blank" rel="noopener noreferrer">TIKTOK</a>
-            </div>
-            <p class="font-bold uppercase tracking-widest text-[9px] text-neutral-500"><span id="copyrightYear"></span> 19 BULL GYM KL</p>
         </div>
     </footer>
 
-    <!-- Mobile floating WhatsApp CTA (mobile-first) -->
-    <div class="fixed bottom-6 right-5 z-50 md:hidden flex flex-col items-end gap-2" id="mobileWaCta">
-        <a href="https://wa.me/60127989035?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-green-500 text-white font-bold text-sm py-3 px-4 rounded-full shadow-xl" style="box-shadow:0 4px 18px rgba(37,211,102,0.5)">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" /><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.83L.057 23.994l6.304-1.647A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-4.988-1.362l-.357-.213-3.742.977 1.004-3.632-.234-.373A9.822 9.822 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z" /></svg>
-            WhatsApp Us
+    <!-- Mobile bottom action bar -->
+    <div class="action-bar" id="actionBar">
+        <a href="tel:+60127989032" class="btn btn-ghost call" aria-label="Call Bull Gym 19"><span class="icon">call</span></a>
+        <a href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.5 5.8L0 24l6.4-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.5-1.5-3.3-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2s9.8 4.4 9.8 9.8-4.4 9.8-9.8 9.8z"/></svg>
+            Join on WhatsApp
         </a>
     </div>
 
-    <!-- Desktop sticky CTA -->
-    <a id="stickyCta" href="#membership" class="sticky-cta-desktop hide">
-        <span class="material-symbols-outlined text-lg">fitness_center</span>
-        <span id="stickyCtaText">Join from RM60/month</span>
+    <!-- Desktop floating WhatsApp -->
+    <a class="wa-float" id="waFloat" href="https://wa.me/60127989735?text=Hi%2C%20I%20want%20to%20join%20Bull%20Gym%2019." target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.5 5.8L0 24l6.4-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.5-1.5-3.3-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2s9.8 4.4 9.8 9.8-4.4 9.8-9.8 9.8z"/></svg>
+        Chat with us
     </a>
 
     <script>
-// Dynamic copyright year
-document.getElementById('copyrightYear').textContent = '© ' + new Date().getFullYear();
+    (function () {
+        'use strict';
 
-const observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('visible');
+        // Copyright year
+        document.getElementById('copyrightYear').textContent = '© ' + new Date().getFullYear();
+
+        // ---------- Reveal on scroll ----------
+        var reveals = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+            reveals.forEach(function (el) { io.observe(el); });
+        } else {
+            reveals.forEach(function (el) { el.classList.add('in'); });
+        }
+
+        // ---------- Mobile drawer ----------
+        var drawer = document.getElementById('drawer');
+        var openBtn = document.getElementById('menuOpen');
+        var closeBtn = document.getElementById('menuClose');
+        function setDrawer(open) {
+            drawer.classList.toggle('open', open);
+            drawer.setAttribute('aria-hidden', String(!open));
+            openBtn.setAttribute('aria-expanded', String(open));
+            document.body.classList.toggle('locked', open);
+            if (open) closeBtn.focus();
+        }
+        openBtn.addEventListener('click', function () { setDrawer(true); });
+        closeBtn.addEventListener('click', function () { setDrawer(false); openBtn.focus(); });
+        drawer.querySelectorAll('[data-close], .drawer-foot a').forEach(function (a) {
+            a.addEventListener('click', function () { setDrawer(false); });
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawer.classList.contains('open')) setDrawer(false); });
+        window.matchMedia('(min-width: 960px)').addEventListener('change', function (m) { if (m.matches) setDrawer(false); });
+
+        // ---------- Scroll: nav state, parallax, floating CTAs, active link ----------
+        var navbar = document.getElementById('navbar');
+        var heroImg = document.getElementById('heroImg');
+        var actionBar = document.getElementById('actionBar');
+        var waFloat = document.getElementById('waFloat');
+        var navLinks = document.querySelectorAll('.nav-links a');
+        var tracked = ['home', 'programs', 'membership', 'hours', 'contact']
+            .map(function (id) { return document.getElementById(id); }).filter(Boolean);
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var ticking = false;
+
+        function onScroll() {
+            var y = window.scrollY;
+            var vh = window.innerHeight;
+            navbar.classList.toggle('scrolled', y > 24);
+            if (!reduceMotion && y < vh) heroImg.style.transform = 'translate3d(0,' + (y * 0.25) + 'px,0)';
+            var pastHero = y > vh * 0.6;
+            actionBar.classList.toggle('show', pastHero);
+            waFloat.classList.toggle('show', pastHero);
+
+            var current = 'home';
+            tracked.forEach(function (s) { if (y >= s.offsetTop - vh * 0.35) current = s.id; });
+            navLinks.forEach(function (a) { a.classList.toggle('active', a.dataset.section === current); });
+            ticking = false;
+        }
+        window.addEventListener('scroll', function () {
+            if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+        }, { passive: true });
+        onScroll();
+
+        // ---------- Pricing toggle ----------
+        var toggle = document.getElementById('periodToggle');
+        var plans = document.querySelectorAll('.plan[data-m1]');
+        toggle.querySelectorAll('button').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var p = btn.dataset.period;
+                toggle.dataset.period = p;
+                toggle.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+                plans.forEach(function (plan) {
+                    var m1 = Number(plan.dataset.m1), m3 = Number(plan.dataset.m3);
+                    var amt = plan.querySelector('.amt'), per = plan.querySelector('.per'), note = plan.querySelector('.price-note');
+                    amt.style.opacity = '0';
+                    setTimeout(function () {
+                        amt.textContent = p === '3' ? m3 : m1;
+                        per.textContent = p === '3' ? '/ 3 months' : '/ 1 month';
+                        if (p === '3') {
+                            note.textContent = 'Save RM' + (m1 * 3 - m3) + ' vs paying monthly';
+                            note.classList.add('good');
+                        } else {
+                            note.innerHTML = '&nbsp;';
+                            note.classList.remove('good');
                         }
-                    });
-}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
-document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .scale-in').forEach((el) => {
-                    observer.observe(el);
-});
-
-// Cache DOM elements
-let heroImg = document.getElementById('heroImg');
-let navbar = document.getElementById('navbar');
-const sections = document.querySelectorAll('section, header');
-const navLinks = document.querySelectorAll('.nav-link');
-
-// COMBINED SCROLL LISTENER - Performance optimized
-window.addEventListener('scroll', () => {
-                    let scrolled = window.pageYOffset;
-
-                    // Parallax effect
-                    if (scrolled < window.innerHeight) {
-                        heroImg.style.transform = 'translateY(' + (scrolled * 0.5) + 'px)';
-                    }
-
-                    // Navbar background
-                    if (scrolled > 100) {
-                        navbar.classList.add('scrolled');
-                    } else {
-                        navbar.classList.remove('scrolled');
-                    }
-
-                    // Active navigation tracking
-                    let current = 'home';
-                    sections.forEach(section => {
-                        const sectionTop = section.offsetTop;
-                        if (scrolled >= (sectionTop - 200)) {
-                            current = section.getAttribute('id') || 'home';
-                        }
-                    });
-
-                    navLinks.forEach(link => {
-                        link.classList.remove('active');
-                        if (link.getAttribute('data-section') === current) {
-                            link.classList.add('active');
-                        }
-                    });
-});
-
-// Initial hero animation
-window.addEventListener('load', () => {
-                    document.querySelectorAll('header .fade-in').forEach(el => {
-                        el.classList.add('visible');
-                    });
-});
-
-// Autoplay video on scroll into view
-const gymVideo = document.getElementById('gymVideo');
-if (gymVideo) {
-                    const videoObserver = new IntersectionObserver((entries) => {
-                        entries.forEach(entry => {
-                            if (entry.isIntersecting) {
-                                gymVideo.play();
-                            } else {
-                                gymVideo.pause();
-                            }
-                        });
-                    }, { threshold: 0.5 });
-                    videoObserver.observe(gymVideo);
-}
-
-// Video overlay play button
-function startGymVideo() {
-                    const overlay = document.getElementById('videoOverlay');
-                    const video = document.getElementById('gymVideo');
-                    if (overlay) overlay.style.display = 'none';
-                    if (video) { video.play(); }
-}
-
-// Dynamic sticky CTA rotation
-(function() {
-                    const messages = [
-                        'Join from RM60/month',
-                        'Memberships from RM60/month',
-                        'Claim Student Discount',
-                        'Book a Trial for RM5',
-                        'No Contract — Join Now'
-                    ];
-                    let idx = 0;
-                    const cta = document.getElementById('stickyCta');
-                    const ctaText = document.getElementById('stickyCtaText');
-                    if (!cta || !ctaText) return;
-                    // Show after scrolling past hero
-                    const heroEl = document.querySelector('header');
-                    const ctaObserver = new IntersectionObserver((entries) => {
-                        entries.forEach(e => {
-                            if (e.isIntersecting) { cta.classList.add('hide'); }
-                            else { cta.classList.remove('hide'); }
-                        });
-                    }, { threshold: 0.2 });
-                    if (heroEl) ctaObserver.observe(heroEl);
-                    setInterval(function() {
-                        cta.style.opacity = '0';
-                        setTimeout(function() {
-                            idx = (idx + 1) % messages.length;
-                            ctaText.textContent = messages[idx];
-                            cta.style.opacity = '';
-                        }, 400);
-                    }, 3500);
-})();
-
-// Gym access status — always calculated using Malaysia time (Asia/Kuala_Lumpur).
-(function () {
-            const badge = document.getElementById('crowdBadge');
-            if (!badge) return;
-
-            const timeFormatter = new Intl.DateTimeFormat('en-GB', {
-                timeZone: 'Asia/Kuala_Lumpur',
-                weekday: 'short',
-                hour: '2-digit',
-                minute: '2-digit',
-                hourCycle: 'h23'
+                        amt.style.opacity = '';
+                    }, 160);
+                });
             });
+        });
 
-            function updateGymAccessStatus() {
-                const parts = Object.fromEntries(
-                    timeFormatter.formatToParts(new Date()).map(part => [part.type, part.value])
-                );
+        // ---------- Video ----------
+        var video = document.getElementById('gymVideo');
+        var overlay = document.getElementById('videoOverlay');
+        var fallback = document.getElementById('videoFallback');
+        function showFallback() { overlay.style.display = 'none'; video.style.display = 'none'; fallback.style.display = 'grid'; }
+        video.querySelector('source').addEventListener('error', showFallback);
+        overlay.addEventListener('click', function () {
+            overlay.style.display = 'none';
+            video.setAttribute('controls', '');
+            var p = video.play();
+            if (p && p.catch) p.catch(showFallback);
+        });
 
-                const day = parts.weekday; // Malaysia local weekday
-                const hour = Number(parts.hour);
-                const minute = Number(parts.minute);
-                const minutesNow = hour * 60 + minute;
+        // ---------- Open / closed status (always Malaysia time) ----------
+        var badge = document.getElementById('crowdBadge');
+        var fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kuala_Lumpur', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+        var dayIndex = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        function updateStatus() {
+            var parts = {};
+            fmt.formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+            var day = parts.weekday, mins = Number(parts.hour) * 60 + Number(parts.minute);
+            var sun = day === 'Sun';
+            var close = sun ? 22 * 60 : 24 * 60;
+            var memberOpen = mins >= 6 * 60 && mins < close;
+            var publicOpen = mins >= (sun ? 12 : 9) * 60 && mins < close;
+            var msg;
+            if (publicOpen) msg = 'Open now · until ' + (sun ? '10 PM' : '12 AM');
+            else if (memberOpen) msg = 'Members only · walk-ins from ' + (sun ? '12 PM' : '9 AM');
+            else msg = 'Closed · opens 6 AM for members';
+            badge.classList.toggle('open', memberOpen);
+            badge.querySelector('.txt').textContent = msg;
 
-                const isSunday = day === 'Sun';
-                const memberOpen = minutesNow >= 6 * 60 &&
-                    minutesNow < (isSunday ? 22 * 60 : 24 * 60);
-                const publicOpen = minutesNow >= (isSunday ? 12 * 60 : 9 * 60) &&
-                    minutesNow < (isSunday ? 22 * 60 : 24 * 60);
-
-                let message;
-                let color;
-                let dot;
-
-                if (publicOpen) {
-                    message = isSunday
-                        ? 'OPEN — Sunday operating hours'
-                        : 'OPEN — Operating hours';
-                    color = '#22c55e';
-                    dot = '🟢';
-                } else if (memberOpen) {
-                    message = isSunday
-                        ? 'MEMBERS ONLY — Non-members from 12 PM'
-                        : 'MEMBERS ONLY — Non-members from 9 AM';
-                    color = '#22c55e';
-                    dot = '🟢';
-                } else {
-                    message = isSunday
-                        ? 'CLOSED — Opens 6 AM for members'
-                        : 'CLOSED — Opens 6 AM for members';
-                    color = '#6b7280';
-                    dot = '⚫';
-                }
-
-                badge.style.color = color;
-                badge.style.borderColor = color;
-                badge.style.background = color + '18';
-                badge.textContent = dot + ' NOW: ' + message;
-            }
-
-            updateGymAccessStatus();
-            // Refresh regularly so the badge remains accurate if the page stays open.
-            setInterval(updateGymAccessStatus, 60 * 1000);
-})();
-
-
-// Button ripple effect
-document.addEventListener('click', function(e) {
-                    const btn = e.target.closest('.btn-ripple');
-                    if (!btn) return;
-                    const circle = document.createElement('span');
-                    circle.classList.add('ripple');
-                    const rect = btn.getBoundingClientRect();
-                    const size = Math.max(rect.width, rect.height);
-                    circle.style.cssText = `width:${size}px;height:${size}px;left:${e.clientX-rect.left-size/2}px;top:${e.clientY-rect.top-size/2}px`;
-                    btn.appendChild(circle);
-                    circle.addEventListener('animationend', () => circle.remove());
-});
-
-// 3D card tilt
-document.querySelectorAll('.tilt-card').forEach(card => {
-                    card.addEventListener('mousemove', function(e) {
-                        const rect = card.getBoundingClientRect();
-                        const x = ((e.clientX - rect.left) / rect.width - 0.5) * 16;
-                        const y = ((e.clientY - rect.top) / rect.height - 0.5) * -16;
-                        card.style.transform = `perspective(600px) rotateY(${x}deg) rotateX(${y}deg) scale(1.02)`;
-                    });
-                    card.addEventListener('mouseleave', function() {
-                        card.style.transform = '';
-                    });
-});
-
-// Mobile menu toggle
-function toggleMobileMenu() {
-                    const menu = document.getElementById('mobileMenu');
-                    menu.classList.toggle('open');
-}
+            var today = dayIndex[day];
+            document.querySelectorAll('.hours-row[data-days]').forEach(function (row) {
+                row.classList.toggle('is-today', row.dataset.days.split(',').map(Number).indexOf(today) !== -1);
+            });
+        }
+        updateStatus();
+        setInterval(updateStatus, 60000);
+    })();
     </script>
-
-    <!-- Instagram Embed Script -->
-    <script async src="//www.instagram.com/embed.js"></script>
-
 </body>
 </html>
