@@ -571,7 +571,7 @@ project/
 <p class="text-lg font-bold">012-798 9035</p>
 <p class="text-lg font-bold">012-798 9735</p>
 <a href="https://wa.me/60127989035">
-<a href="https://wa.me/60127989735">
+<a href="https://wa.me/60127989035">
 ```
 
 #### Change Address
